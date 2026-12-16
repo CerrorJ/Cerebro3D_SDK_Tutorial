@@ -19,6 +19,13 @@ const write = process.argv.includes('--write')
 for (const [source, name] of files) {
   const output = new URL(name, target)
   if (write) { await mkdir(new URL('.', output), { recursive: true }); await copyFile(source, output) }
-  else if (!(await readFile(source)).equals(await readFile(output))) throw new Error(`Asset differs: ${name}; run pnpm assets:sync`)
+  else {
+    const [expected, actual] = await Promise.all([readFile(source), readFile(output)])
+    // Git may convert line endings for text fixtures when checking out on Windows.
+    const matches = /\.(gltf|js|txt)$/.test(name)
+      ? expected.toString('utf8').replaceAll('\r\n', '\n') === actual.toString('utf8').replaceAll('\r\n', '\n')
+      : expected.equals(actual)
+    if (!matches) throw new Error(`Asset differs: ${name}; run pnpm assets:sync`)
+  }
 }
 console.log(`${write ? 'Prepared' : 'Verified'} ${files.length} local decoder/model/license assets.`)

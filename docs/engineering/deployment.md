@@ -32,12 +32,13 @@ Remove-Item Env:DOCS_BASE
 
 ## SDK 包交付
 
-业务交付优先验证真实 `cerebro3d-core-1.0.0.tgz` 安装包（由 SDK 根目录 `pnpm -C packages/core pack` 生成，MIT 许可证），而不是只运行 workspace 链接。SDK 1.0.0 仓库提供以下验证命令：
+业务交付时，用实际交付的 `cerebro3d-core-1.0.0.tgz` 在独立应用中验收。可使用[正式发布资产](/guide/installation#安装正式发布包)，或从 SDK `v1.0.0` 重新打包。以下命令在 SDK 仓库根目录运行。
 
 - `pnpm check:api`：核对 445 项包根公开 API 声明与冻结基线。
-- `pnpm check:package --browser` / `--webgpu`：在隔离的原生 TS 与 Vue 消费者中安装真实 `.tgz` 并完成类型检查、构建与浏览器验收。
+- `pnpm check:package --browser`：在隔离的原生 TypeScript 与 Vue 消费者中验收新构建的 `.tgz`。`--engine firefox`、`--engine webkit` 选择对应浏览器引擎，`--webgpu` 启用原生 WebGPU 与高级功能检查。
 - `pnpm check:models` / `pnpm check:lifecycle`：验证全格式模型加载（含 3MF 守卫）与引擎生命周期/恢复路径。
-- `pnpm check:release --full`：运行完整发布验收套件。
+- `pnpm check:release --browser`：运行封版 CI 的 Windows 软件检查路径。
+- `pnpm check:release --full`：增加更广的模型、浏览器和原生 WebGPU 验收，最后调用 `check:stable`，要求与当前源码对应的发布证据，包括物理 XR 和第二块 GPU。该命令与 GitHub Actions 封版软件检查是两个入口。[SDK 验收脚本](https://github.com/CerrorJ/Cerebro3D-SDK/blob/0809092717749b8931404555ac8809d8aa926d64/scripts/check-release.mjs)
 
 已有 smoke 允许部分预期硬件能力阻塞，不能把脚本最终通过当成未实测 GPU 或物理 XR 头显的认证。
 

@@ -21,7 +21,7 @@ API 参考完整性、示例可编译、浏览器运行通过和真实设备认�
 
 - 全站通过 `pnpm docs:check`（445 导出 / 31 门面 / 211 成员 / 26 事件）、`pnpm lessons:check`（35 片段 / 113 运行源码指纹）、`pnpm assets:check`（11 本地解码与压缩样本）、`vue-tsc --noEmit` 与 VitePress 133 页静态构建及链接检查。
 - 在 Windows 本地无头 Chrome 上复验生产预览：首页、封版状态页、错误码速查与能力边界页面渲染无误且无控制台/页面异常；模型查看器画布为 `data-engine="Cerebro3D Engine"`，运行诊断快照报告 `"sdkVersion": "1.0.0"`；Draco、Meshopt、KTX2 三个压缩模型均加载成功且模型数为 1。
-- 同级 SDK `v1.0.0` 封版已在 GitHub Actions 通过 Windows（Node 22 / 24）发布验收及 Chrome、Edge、Firefox、WebKit 打包消费者套件验证（详见 SDK `RELEASE_NOTES.md`）。
+- SDK 标签提交 `0809092` 的 Windows Node 22/24 软件检查和 Firefox、WebKit 打包消费者任务通过。Chrome、Edge 等消费者验证的发布口径见 SDK 发布说明。[封版 CI](https://github.com/CerrorJ/Cerebro3D-SDK/actions/runs/49751137065) · [SDK 发布说明](https://github.com/CerrorJ/Cerebro3D-SDK/blob/0809092717749b8931404555ac8809d8aa926d64/RELEASE_NOTES.md)
 
 **2026-10-22 深度设备与子路径验证**（Windows / Headless Chrome 155，WebGPU adapter 为 Intel gen-12lp，报告 `isFallbackAdapter: false`）：
 
@@ -37,7 +37,7 @@ API 参考完整性、示例可编译、浏览器运行通过和真实设备认�
 
 ## 防止教程再次失步
 
-- `pnpm docs:check`：检查公开声明与生成参考的一致性，以及门面到教程的关联。
+- `pnpm docs:check`：逐项比较重新生成的声明与 SDK 发布基线，并验证生成参考及门面到教程的关联。
 - `pnpm lessons:check`：检查正文源码引用及非空 region，比较 SDK 运行源码指纹；实现变化但声明不变时也会提醒复核。
 - `pnpm assets:check`：检查本地解码器、样本和许可证是否匹配当前来源。
 - `pnpm typecheck`：检查所有 TypeScript、TSX 和 Vue 示例。

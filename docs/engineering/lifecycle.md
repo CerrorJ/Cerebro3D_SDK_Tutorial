@@ -8,7 +8,7 @@
 
 `dispose()` 调用后同步进入 `disposing` 并停止渲染；除允许的诊断与清理接口外，其他运行操作都会拒绝；并发销毁调用共享同一次清理。即使部分内部模块清理失败，引擎仍会继续清理其余模块、最终进入 `disposed` 并释放容器归属（调用方仍应捕获异常）。复用容器必须等待 `dispose()` 完成。
 
-SDK 清理仅移除自己拥有的画布（带 `data-engine="Cerebro3D Engine"` 属性），保留宿主自己持有的 DOM。业务组件仍需释放自己建立的事件、计时器、观察器和对象 URL。原生 TypeScript 场景下处理挂载期间取消与串行重建的包装器范例，也可对照同级 SDK 的 `docs/zh/stable-migration-guide.md`。
+SDK 清理时移除自己拥有的画布（带 `data-engine="Cerebro3D Engine"` 属性），保留宿主 DOM。业务组件负责清理自己注册的监听、计时器、观察器和对象 URL。挂载期间取消与串行重建可直接参考[封版迁移指南的原生 TypeScript 示例](https://github.com/CerrorJ/Cerebro3D-SDK/blob/0809092717749b8931404555ac8809d8aa926d64/docs/zh/stable-migration-guide.md)。
 
 ## 用请求序号保护业务 UI
 

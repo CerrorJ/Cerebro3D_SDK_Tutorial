@@ -6,9 +6,14 @@ import { createHash } from 'node:crypto'
 import { curriculum, moduleNames } from './curriculum.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const sdk = resolve(root, '../Cerebro3D-SDK/packages/core')
+const sdkRoot = resolve(root, '../Cerebro3D-SDK')
+const sdk = join(sdkRoot, 'packages/core')
 const write = process.argv.includes('--write')
 if (process.argv.slice(2).some(flag => flag !== '--write')) throw new Error('Usage: node scripts/sync-reference.mjs [--write]')
+const { version: guideVersion } = JSON.parse(await readFile(join(root, 'package.json'), 'utf8'))
+const { version: sdkVersion } = JSON.parse(await readFile(join(sdk, 'package.json'), 'utf8'))
+if (sdkVersion !== guideVersion) throw new Error(`Guide ${guideVersion} requires SDK ${guideVersion}; found ${sdkVersion}.`)
+
 const config = ts.readConfigFile(join(sdk, 'tsconfig.build.json'), ts.sys.readFile)
 if (config.error) throw new Error(ts.flattenDiagnosticMessageText(config.error.messageText, '\n'))
 const parsed = ts.parseJsonConfigFileContent(config.config, ts.sys, sdk)
@@ -48,6 +53,11 @@ const records = symbols.map(exported => {
     symbol, nodes,
   }
 }).sort((a, b) => a.name.localeCompare(b.name, 'en'))
+const signatures = records.map(({ name, source, declaration }) => ({ name, source, declaration }))
+const sdkContract = JSON.parse(await readFile(join(sdkRoot, 'docs/api/public-api.baseline.json'), 'utf8'))
+if (sdkContract.formatVersion !== 1 || JSON.stringify(sdkContract.exports) !== JSON.stringify(signatures)) {
+  throw new Error(`Emitted declarations differ from the SDK ${sdkVersion} public API baseline. Verify the SDK checkout before synchronizing the guide.`)
+}
 const byName = new Map(records.map(record => [record.name, record]))
 const engine = byName.get('CerebroEngine')
 const engineType = checker.getDeclaredTypeOfSymbol(engine.symbol)
@@ -128,8 +138,8 @@ files.set('docs/api/facades/index.md', '---\nprev: false\nnext: false\n---\n\n' 
 
 const events = checker.getPropertiesOfType(checker.getDeclaredTypeOfSymbol(byName.get('EngineEventMap').symbol))
 const inventory = {
-  sdkVersion: JSON.parse(await readFile(join(sdk, 'package.json'), 'utf8')).version,
-  sourceHash: createHash('sha256').update(JSON.stringify(records.map(({ name, source, declaration }) => ({ name, source, declaration })))).digest('hex'),
+  sdkVersion,
+  sourceHash: createHash('sha256').update(JSON.stringify(signatures)).digest('hex'),
   exports: records.map(item => ({ name: item.name, source: item.source, reference: referenceLink(item) })),
   facades: facades.map(({ property, type, record }) => ({
     property, type, tutorial: curriculum[property][1],
@@ -138,7 +148,7 @@ const inventory = {
   events: events.map(event => event.name),
 }
 files.set('scripts/public-api-inventory.json', JSON.stringify(inventory, null, 2) + '\n')
-let coverage = `# 教程覆盖清单\n\n覆盖基准：本地 SDK **${inventory.sdkVersion}** 的当前公开声明；不把规划中的能力算作已实现。\n\n- 包根导出：**${records.length}** 个，全部具有原始类型/函数签名参考。\n- 引擎公开门面：**${facades.length}** 个，全部关联操作教程。\n- 门面方法与属性：**${memberCount}** 项，全部有逐项 API 签名。\n- 事件：**${events.length}** 个，全部包含在事件类型参考。\n\n“参考已覆盖”表示契约有文档，不代表对应能力在每个 GPU、浏览器或头显上验证通过。实践示例的类型检查也不替代设备测试。\n\n## 按功能阅读\n\n| 功能入口 | 操作教程 | 逐项 API | 方法/属性数量 |\n| --- | --- | --- | --- |\n`
+let coverage = `# 教程覆盖清单\n\n覆盖基准为 SDK **${sdkVersion}** 的包根公开 API，所有生成签名均与 [SDK 发布基线](/resources/status#权威参考来源)逐项比对。\n\n- 包根导出：**${records.length}** 个，全部具有原始类型/函数签名参考。\n- 引擎公开门面：**${facades.length}** 个，全部关联操作教程。\n- 门面方法与属性：**${memberCount}** 项，全部有逐项 API 签名。\n- 事件：**${events.length}** 个，全部包含在事件类型参考。\n\n设备验证范围见[实战覆盖与验证](/resources/validation)。\n\n## 按功能阅读\n\n| 功能入口 | 操作教程 | 逐项 API | 方法/属性数量 |\n| --- | --- | --- | --- |\n`
 for (const item of inventory.facades) coverage += `| \`engine.${item.property}\` | [${curriculum[item.property][0]}](${item.tutorial}) | [完整参考](/api/facades/${item.property}) | ${item.members.length} |\n`
 coverage += '\n## 完整类型与事件\n\n查看[全部公开导出](/reference/index)、[完整事件契约](/reference/events-event-map#engineeventmap)与[配置契约](/reference/config-types)。\n\n## 更新与检查\n\n```sh\npnpm docs:sync\npnpm docs:check\npnpm build\n```\n\n同步器从 SDK 源码在内存中重新生成声明，处理推导返回类型，不依赖旧 dist 或手写 API 清单。它会检查每个门面都存在对应的人工教程、逐项参考与索引；公开契约或参考文件发生变化时，检查失败，要求重新同步并审阅。\n\n覆盖基准指纹：`' + inventory.sourceHash + '`。\n'
 coverage += '\n## 实战与行为变化\n\nAPI 声明完整不代表每项能力都有设备证据。查看[实战覆盖与验证](/resources/validation)获取真实 GPU 读回、压缩模型、动态媒体、React 与 XR 的操作入口和验证边界。\n\n`pnpm lessons:check` 另外校验源码 region 与 SDK 运行源码指纹；实现变更但声明不变时也要求人工复核。更新说明和相关例程后，才使用 `pnpm lessons:accept` 接受运行源码基线。该提醒不自动证明语义兼容或设备正确性。\n'
@@ -153,7 +163,7 @@ const stale = actualFiles.filter(file => file.endsWith('.md') && !expectedFiles.
 const differences = []
 for (const [file, content] of files) {
   const old = await readFile(join(root, file), 'utf8').catch(error => { if (error.code === 'ENOENT') return null; throw error })
-  if (old !== content) {
+  if (old?.replaceAll('\r\n', '\n') !== content) {
     differences.push(file)
     if (write) { await mkdir(dirname(join(root, file)), { recursive: true }); await writeFile(join(root, file), content, 'utf8') }
   }

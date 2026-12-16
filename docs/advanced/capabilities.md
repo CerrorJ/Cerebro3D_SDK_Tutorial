@@ -16,10 +16,8 @@ SDK `1.0.0` 已冻结包根公开 API 与 revision 1 场景快照，并完成了
 
 ## 1.0.0 硬件与浏览器覆盖边界
 
-依据同级 SDK 1.0.0 `RELEASE_NOTES.md` 的公开边界说明：
-
-- **跨浏览器打包消费者**：已在 Windows（Node 22 / 24）及 Chrome、Edge、Firefox、WebKit 消费者套件上通过真实 `.tgz` 验证；但 WebKit 自动化不代表对物理 macOS / iOS 真机 Safari 的认证。
-- **原生 WebGPU**：仅在 Windows / Intel UHD 770 单物理 GPU 上完成原生实测（包含 Compute 读回、四通道 PostFX、真实 Three TSL 与 30 分钟 soak）；未覆盖第二物理 GPU/独立显卡驱动组合。
+- **跨浏览器打包消费者**：发布说明记录了 Chrome、Edge、Firefox 和 WebKit 消费者套件的验证。封版提交的 CI 记录包含 Windows Node 22/24 软件检查及 Firefox、WebKit 消费者任务。macOS 和 iOS 真机上的 Safari 仍需实测。[SDK 发布说明](https://github.com/CerrorJ/Cerebro3D-SDK/blob/0809092717749b8931404555ac8809d8aa926d64/RELEASE_NOTES.md) · [封版 CI](https://github.com/CerrorJ/Cerebro3D-SDK/actions/runs/49751137065)
+- **原生 WebGPU**：1.0.0 发布说明记录了 Windows / Intel UHD 770 单卡上的 Compute 读回、四个 pass 的 PostFX 和真实 Three TSL 验证。第二块物理 GPU 与其他驱动组合仍需实测。
 - **WebXR**：原生场景渲染仅支持 **WebGL** 后端（WebGPU 后端显式拒绝），在软件/provider 套件中完成了 projection layer 与首帧链路验证，尚未在物理 XR 头显上实测。
 - **压缩解码**：KTX2 与 Meshopt 需要应用自行托管并正确配置解码/转码资产。
 - **场景快照**：Scene JSON（revision 1）是诊断与检查快照，不包含顶点缓冲、贴图像素、动画片段或回调，不提供无损场景恢复导入。
@@ -41,11 +39,4 @@ SDK `1.0.0` 已冻结包根公开 API 与 revision 1 场景快照，并完成了
 
 ## 发布与验收文档入口
 
-同级 SDK 1.0.0 仓库保留了以下权威公开文档供进一步核对：
-
-- `RELEASE_NOTES.md`：1.0.0 封版摘要、CI 证据与硬件覆盖边界。
-- `docs/api/compatibility-contract.md`：包根 API 冻结规则、revision 1 快照契约、Three TSL 与原生 WebGPU/XR 互操作约定。
-- `docs/api/runtime-providers.md`：原生 Compute、PostFX、TSL 与 WebXR 应用示例及真实头显验收命令。
-- `docs/zh/stable-migration-guide.md`：外部打包接入、生命周期、3MF 守卫与迁移指南。
-
-在 SDK 仓库中，可通过 `pnpm check:api`、`pnpm check:package --browser`（或 `--webgpu`）与 `pnpm check:release --full` 复现发布验收；高级能力在业务交付前仍需在目标硬件上独立验证。
+SDK 封版文档与验收命令分别汇总在[权威参考来源](/resources/status#权威参考来源)与[SDK 包交付](/engineering/deployment#sdk-包交付)。

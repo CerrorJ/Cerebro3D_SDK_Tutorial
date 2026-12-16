@@ -1,12 +1,12 @@
 # 1.0.0 封版说明与学习路径
 
-本指南对应同级 Cerebro3D SDK **1.0.0 正式封版**（Git Tag `v1.0.0`，MIT 许可证），同步封版日期为 **2026-12-16**。
+本指南随 Cerebro3D SDK **1.0.0** 于 **2026-12-16** 同步封版，暂不做增量更新。版本基准为 SDK 标签 `v1.0.0` 指向的提交 `0809092717749b8931404555ac8809d8aa926d64`，采用 MIT 许可证。业务接入与本地复建的步骤见[安装指南](/guide/installation)和[快速上手](/guide/quick-start)。
 
 ## 当前定位与封版说明
 
 - **SDK 1.0.0 冻结契约**：正式冻结包根 `@cerebro3d/core` 导出的 445 项公开 API 声明（含 31 个 `CerebroEngine` 门面、211 项门面方法与属性、26 个类型化事件）以及场景 JSON 快照契约（revision 1，由 `SCENE_SERIALIZATION_SCHEMA_VERSION` 独立标识）。
-- **指南同步封版**：本指南已完成与 SDK 1.0.0 的全量声明同步、源码指纹复核、压缩解码资产同步与缺失契约补齐，随 SDK 1.0.0 同步封版，暂不再做增量更新。
-- **硬件与运行时边界**：1.0.0 封版已在 Windows（Node 22/24）与 Chrome、Edge、Firefox、WebKit 消费者套件上通过发布验收；但原生 WebGPU 仅在 Windows / Intel UHD 770 单卡验证，WebXR 场景渲染仅支持 WebGL 且未做物理头显实测，WebKit 自动化不替代 Apple 真机 Safari 认证。详细边界见[高级能力边界](/advanced/capabilities)与[实战覆盖与验证](/resources/validation)。
+- **封版 CI**：标签提交通过 Windows Node 22 和 24 发布软件检查，以及 Firefox 和 WebKit 安装包消费者任务。[该提交的 GitHub Actions 记录](https://github.com/CerrorJ/Cerebro3D-SDK/actions/runs/49751137065)
+- **设备范围**：SDK 发布说明记录了 Windows / Intel UHD 770 单卡的原生 WebGPU 实测，以及 WebGL WebXR 的软件验证。物理 XR 头显、第二块物理 GPU 和 Apple 真机 Safari 仍需目标设备验收。详见[高级能力边界](/advanced/capabilities)与[实战覆盖与验证](/resources/validation)。
 
 ## 推荐学习顺序
 
@@ -31,6 +31,13 @@
 
 ## 权威参考来源
 
-内容直接依据同级 SDK 1.0.0 仓库的 `README.md`、`RELEASE_NOTES.md`、`LICENSE`、`packages/core/README.md`、`docs/api/compatibility-contract.md`、`docs/api/runtime-providers.md`、`docs/zh/stable-migration-guide.md`，以及 `packages/core/src/` 的冻结源码与类型声明。
-
-站点由 [VitePress](https://vitepress.dev/) 构建，文档内容与可交互示例一同维护。
+| 来源 | 核对内容 |
+| --- | --- |
+| [SDK v1.0.0 正式发布](https://github.com/CerrorJ/Cerebro3D-SDK/releases/tag/v1.0.0) | `cerebro3d-core-1.0.0.tgz` |
+| [封版发布说明](https://github.com/CerrorJ/Cerebro3D-SDK/blob/0809092717749b8931404555ac8809d8aa926d64/RELEASE_NOTES.md) | 版本范围、发布验收与硬件边界 |
+| [核心包接入说明](https://github.com/CerrorJ/Cerebro3D-SDK/blob/0809092717749b8931404555ac8809d8aa926d64/packages/core/README.md) | 运行环境、包入口与基本用法 |
+| [公开 API 与快照契约](https://github.com/CerrorJ/Cerebro3D-SDK/blob/0809092717749b8931404555ac8809d8aa926d64/docs/api/compatibility-contract.md) | 兼容性、生命周期和 Scene JSON revision 1 |
+| [公开声明基线](https://github.com/CerrorJ/Cerebro3D-SDK/blob/0809092717749b8931404555ac8809d8aa926d64/docs/api/public-api.baseline.json) | 445 项签名及来源，供 `pnpm docs:check` 逐项核对 |
+| [中文接入与迁移指南](https://github.com/CerrorJ/Cerebro3D-SDK/blob/0809092717749b8931404555ac8809d8aa926d64/docs/zh/stable-migration-guide.md) | 包入口、框架接入、故障重建与解码资源 |
+| [运行时 Provider 示例](https://github.com/CerrorJ/Cerebro3D-SDK/blob/0809092717749b8931404555ac8809d8aa926d64/docs/api/runtime-providers.md) | WebGPU、TSL 与 WebXR 示例及验收方法 |
+| [核心包封版源码](https://github.com/CerrorJ/Cerebro3D-SDK/tree/0809092717749b8931404555ac8809d8aa926d64/packages/core/src) | 公开入口、运行行为与错误码的实现依据 |

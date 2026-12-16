@@ -7,7 +7,7 @@
 
 <h1 align="center">Cerebro3D SDK 1.0.0 权威中文指南</h1>
 
-<p align="center"><strong>面向业务开发者的交互式 Web 3D 学习手册与全量公开契约参考，与 <a href="https://github.com/CerrorJ/Cerebro3D-SDK">Cerebro3D-SDK v1.0.0</a> 同步封版。</strong></p>
+<p align="center"><strong>面向业务开发者的交互式 Web 3D 学习手册与全量公开契约参考，与 <a href="https://github.com/CerrorJ/Cerebro3D-SDK/releases/tag/v1.0.0">Cerebro3D-SDK v1.0.0</a> 同步封版。</strong></p>
 
 <p align="center">
   <code>SDK 1.0.0 同步封版</code> ·
@@ -27,7 +27,7 @@
 
 ## 核心特点
 
-- **全量公开契约，零遗漏**：完整覆盖 SDK `1.0.0` 冻结的 **31 个公开门面**、**211 项门面方法/属性**、**445 个包根导出**、**26 个类型化事件**、**全模块 `C3D-*` 错误码**与 **Scene JSON revision 1** 快照契约；参考文档直接从 SDK 源码内存生成，构建时自动校验防漂移。
+- 从 SDK 源码生成 **445 个包根导出**的声明参考，涵盖 **31 个公开门面**、**211 项门面方法与属性**和 **26 个类型化事件**。构建时逐项核对 SDK 的公开 API 基线。指南另提供 `C3D-*` 错误码速查及 Scene JSON revision 1 快照说明。
 - **内置真实可交互 3D 演练场**：文档内嵌真实运行的模型查看器、双片段动画演示、Draco / Meshopt / KTX2 压缩模型加载台、动态 Data / Canvas / 视频纹理台、原生 WebGPU Compute 读回与 PostFX 像素验收台，以及 React 18 StrictMode 压力挂载示例。
 - **代码片段即源码**：正文代码通过 region 引用直接来自 `examples/` 中参与 `vue-tsc` 严格类型检查的真实文件，避免示例与实际运行代码失步。
 - **零外部 CDN 依赖**：自带教学装配件、双片段动画模型、三种压缩教学样本及本地 Draco / Basis 解码器与许可证文件，支持离线启动与任意子路径静态部署。
@@ -54,10 +54,10 @@ workspace/
 └─ Cerebro3D-Tutorial/     # 本仓库（如克隆为 Cerebro3D_SDK_Tutorial，按相同层级放置并同步 link 路径）
 ```
 
-先构建 SDK 核心包产物，再启动教程站点：
+在工作目录克隆 SDK 封版标签，再构建核心包。已有同级 SDK 时，请先确认用于复建的是 `v1.0.0`（提交 `0809092717749b8931404555ac8809d8aa926d64`）。
 
 ```sh
-# 1. 构建 SDK 核心包
+git clone --branch v1.0.0 --single-branch https://github.com/CerrorJ/Cerebro3D-SDK.git
 cd Cerebro3D-SDK
 pnpm install --frozen-lockfile
 pnpm build:core
@@ -78,7 +78,7 @@ pnpm dev
 | `pnpm build` | 执行 API 契约、源码片段与指纹、本地资产、类型与文档链接全套校验，并输出静态站点至 `docs/.vitepress/dist/` |
 | `pnpm preview` | 预览生产构建产物（默认端口 `4174`） |
 | `pnpm typecheck` | 运行 `vue-tsc --noEmit` 检查配置、主题与全部 Vue / React / TS 示例 |
-| `pnpm docs:sync` / `pnpm docs:check` | 从 SDK 源码同步 / 校验全部公开 API、类型与覆盖索引 |
+| `pnpm docs:sync` / `pnpm docs:check` | 与 SDK 发布基线核对公开声明，再同步或校验参考文档、类型与覆盖索引 |
 | `pnpm assets:sync` / `pnpm assets:check` | 同步 / 校验本地 Draco / Basis 解码器、压缩样本与许可证 |
 | `pnpm lessons:check` / `pnpm lessons:accept` | 校验正文源码 region 与 SDK 运行源码指纹 / 人工复核后接受新基线 |
 | `pnpm generate:model` | 重新生成无外链教学装配件与双片段动画 glTF 模型 |
@@ -117,8 +117,8 @@ Remove-Item Env:DOCS_BASE
 
 ## 版本与封版状态
 
-- **同步版本**：`1.0.0`（对应 `Cerebro3D-SDK` Tag `v1.0.0`，封版日期 `2026-12-16`）。
-- **封版说明**：本指南已随 `Cerebro3D-SDK 1.0.0` 同步封版归档，暂不再做增量功能更新。全部覆盖指标见 [docs/resources/coverage.md](./docs/resources/coverage.md)，实测记录与边界见 [VERIFICATION.md](./VERIFICATION.md) 与 SDK 仓库的 `RELEASE_NOTES.md`。
+- 本指南随 Cerebro3D SDK `1.0.0` 同步封版，暂不做增量更新。业务接入可直接使用 [SDK 正式发布包](https://github.com/CerrorJ/Cerebro3D-SDK/releases/tag/v1.0.0)。
+- 封版提交、公开契约和对应 CI 记录汇总在[封版说明](./docs/resources/status.md)。本站验证记录见 [VERIFICATION.md](./VERIFICATION.md)。
 
 ## 许可证
 

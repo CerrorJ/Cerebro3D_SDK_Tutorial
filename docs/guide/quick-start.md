@@ -18,9 +18,10 @@
 
 ## 启动教程
 
-先在 SDK 目录安装依赖并生成包产物：
+在两个仓库的上级目录获取 SDK 封版源码，再安装依赖并生成包产物。已有 SDK 仓库时，可用 `git rev-parse HEAD` 核对提交是否为 `0809092717749b8931404555ac8809d8aa926d64`。
 
 ```sh
+git clone --branch v1.0.0 --single-branch https://github.com/CerrorJ/Cerebro3D-SDK.git
 cd Cerebro3D-SDK
 pnpm install --frozen-lockfile
 pnpm build:core
@@ -36,9 +37,7 @@ pnpm dev
 
 打开终端中显示的地址，默认是 `http://127.0.0.1:5174`，进入[模型查看器](/examples/viewer)。你应该能看到一个绿色装配件；拖动鼠标旋转，滚轮缩放，点击部件选择。
 
-::: tip 修改 SDK 之后
-教程连接的是 SDK 包的 `dist` 入口。修改 SDK 源码后，先在 SDK 项目运行 `pnpm build:core`，再刷新教程页面。
-:::
+教程连接的是 SDK 包的 `dist` 入口。首次复建时请执行 `pnpm build:core`，确保 `dist` 来自封版源码。业务项目也可以直接[安装正式发布包](/guide/installation#安装正式发布包)。
 
 ## 把场景接入 Vue
 

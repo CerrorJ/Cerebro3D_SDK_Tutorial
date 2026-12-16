@@ -51,4 +51,4 @@ dispose(): Promise<void>
 
 `CerebroEngine` 1.0.0 冻结了包根公开契约与 revision 1 场景快照结构；内部 kernel、manager 与渲染循环仍属实现细节，不作为外部依赖接口。
 
-源码依据：SDK 仓库中的 `packages/core/src/core/CerebroEngine.ts`、`packages/core/src/core/facades.ts` 与 `docs/api/compatibility-contract.md`。
+容器归属、终止故障、并发清理与快照格式以 [SDK 1.0.0 公开兼容性契约](https://github.com/CerrorJ/Cerebro3D-SDK/blob/0809092717749b8931404555ac8809d8aa926d64/docs/api/compatibility-contract.md)为准。实现入口见[封版 `CerebroEngine` 源码](https://github.com/CerrorJ/Cerebro3D-SDK/blob/0809092717749b8931404555ac8809d8aa926d64/packages/core/src/core/CerebroEngine.ts)。
