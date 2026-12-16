@@ -1,0 +1,2689 @@
+{
+  "sdkVersion": "1.0.0",
+  "sourceHash": "5f1089939773e2cb47cdc8384e4f02cf11349ecbbc976a5aed82c65056ad71a7",
+  "exports": [
+    {
+      "name": "AngleMeasurementSnapshot",
+      "source": "measurement/types.d.ts",
+      "reference": "/reference/measurement-types#anglemeasurementsnapshot"
+    },
+    {
+      "name": "AnimationActiveClipSnapshot",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationactiveclipsnapshot"
+    },
+    {
+      "name": "AnimationClipSnapshot",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationclipsnapshot"
+    },
+    {
+      "name": "AnimationEventPayload",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationeventpayload"
+    },
+    {
+      "name": "AnimationFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#animationfacade"
+    },
+    {
+      "name": "AnimationLoopMode",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationloopmode"
+    },
+    {
+      "name": "AnimationPlaybackOptions",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationplaybackoptions"
+    },
+    {
+      "name": "AnimationRandomTransitionMode",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationrandomtransitionmode"
+    },
+    {
+      "name": "AnimationRandomTransitionOptions",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationrandomtransitionoptions"
+    },
+    {
+      "name": "AnimationSequenceEventPayload",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationsequenceeventpayload"
+    },
+    {
+      "name": "AnimationSequenceMode",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationsequencemode"
+    },
+    {
+      "name": "AnimationSequenceOptions",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationsequenceoptions"
+    },
+    {
+      "name": "AnimationSequenceSnapshot",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationsequencesnapshot"
+    },
+    {
+      "name": "AnimationState",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationstate"
+    },
+    {
+      "name": "AnimationTransitionEventPayload",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationtransitioneventpayload"
+    },
+    {
+      "name": "AnimationTransitionOptions",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationtransitionoptions"
+    },
+    {
+      "name": "AnimationTransitionSnapshot",
+      "source": "animation/types.d.ts",
+      "reference": "/reference/animation-types#animationtransitionsnapshot"
+    },
+    {
+      "name": "AnnotationAnchorKind",
+      "source": "annotation/types.d.ts",
+      "reference": "/reference/annotation-types#annotationanchorkind"
+    },
+    {
+      "name": "AnnotationAnchorSnapshot",
+      "source": "annotation/types.d.ts",
+      "reference": "/reference/annotation-types#annotationanchorsnapshot"
+    },
+    {
+      "name": "AnnotationCreateOptions",
+      "source": "annotation/types.d.ts",
+      "reference": "/reference/annotation-types#annotationcreateoptions"
+    },
+    {
+      "name": "AnnotationFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#annotationfacade"
+    },
+    {
+      "name": "AnnotationLayerKind",
+      "source": "annotation/types.d.ts",
+      "reference": "/reference/annotation-types#annotationlayerkind"
+    },
+    {
+      "name": "AnnotationPointInput",
+      "source": "annotation/types.d.ts",
+      "reference": "/reference/annotation-types#annotationpointinput"
+    },
+    {
+      "name": "AnnotationSnapshot",
+      "source": "annotation/types.d.ts",
+      "reference": "/reference/annotation-types#annotationsnapshot"
+    },
+    {
+      "name": "AnnotationState",
+      "source": "annotation/types.d.ts",
+      "reference": "/reference/annotation-types#annotationstate"
+    },
+    {
+      "name": "AnnotationUpdateOptions",
+      "source": "annotation/types.d.ts",
+      "reference": "/reference/annotation-types#annotationupdateoptions"
+    },
+    {
+      "name": "AreaMeasurementSnapshot",
+      "source": "measurement/types.d.ts",
+      "reference": "/reference/measurement-types#areameasurementsnapshot"
+    },
+    {
+      "name": "AssetCacheResourceKind",
+      "source": "assets/AssetCacheManager.d.ts",
+      "reference": "/reference/assets-asset-cache-manager#assetcacheresourcekind"
+    },
+    {
+      "name": "AssetCacheState",
+      "source": "assets/AssetCacheManager.d.ts",
+      "reference": "/reference/assets-asset-cache-manager#assetcachestate"
+    },
+    {
+      "name": "AssetFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#assetfacade"
+    },
+    {
+      "name": "BasicComputeProviderOptions",
+      "source": "compute/BasicComputeProvider.d.ts",
+      "reference": "/reference/compute-basic-compute-provider#basiccomputeprovideroptions"
+    },
+    {
+      "name": "BasicPhysicsProviderOptions",
+      "source": "physics/BasicPhysicsProvider.d.ts",
+      "reference": "/reference/physics-basic-physics-provider#basicphysicsprovideroptions"
+    },
+    {
+      "name": "BasicTSLProvider",
+      "source": "tsl/BasicTSLProvider.d.ts",
+      "reference": "/reference/tsl-basic-tslprovider#basictslprovider"
+    },
+    {
+      "name": "BasicTSLProviderGraphSnapshot",
+      "source": "tsl/BasicTSLProvider.d.ts",
+      "reference": "/reference/tsl-basic-tslprovider#basictslprovidergraphsnapshot"
+    },
+    {
+      "name": "BasicTSLProviderOptions",
+      "source": "tsl/BasicTSLProvider.d.ts",
+      "reference": "/reference/tsl-basic-tslprovider#basictslprovideroptions"
+    },
+    {
+      "name": "BasicTSLProviderSnapshot",
+      "source": "tsl/BasicTSLProvider.d.ts",
+      "reference": "/reference/tsl-basic-tslprovider#basictslprovidersnapshot"
+    },
+    {
+      "name": "BasicWebGPUPostFXProvider",
+      "source": "postfx/BasicWebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-basic-web-gpupost-fxprovider#basicwebgpupostfxprovider"
+    },
+    {
+      "name": "BasicWebGPUPostFXProviderEffectSnapshot",
+      "source": "postfx/BasicWebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-basic-web-gpupost-fxprovider#basicwebgpupostfxprovidereffectsnapshot"
+    },
+    {
+      "name": "BasicWebGPUPostFXProviderOptions",
+      "source": "postfx/BasicWebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-basic-web-gpupost-fxprovider#basicwebgpupostfxprovideroptions"
+    },
+    {
+      "name": "BasicWebGPUPostFXProviderSnapshot",
+      "source": "postfx/BasicWebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-basic-web-gpupost-fxprovider#basicwebgpupostfxprovidersnapshot"
+    },
+    {
+      "name": "BasicXRRuntimeProvider",
+      "source": "xr/BasicXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-basic-xrruntime-provider#basicxrruntimeprovider"
+    },
+    {
+      "name": "BasicXRRuntimeProviderOptions",
+      "source": "xr/BasicXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-basic-xrruntime-provider#basicxrruntimeprovideroptions"
+    },
+    {
+      "name": "BasicXRRuntimeProviderSessionSnapshot",
+      "source": "xr/BasicXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-basic-xrruntime-provider#basicxrruntimeprovidersessionsnapshot"
+    },
+    {
+      "name": "BasicXRRuntimeProviderSnapshot",
+      "source": "xr/BasicXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-basic-xrruntime-provider#basicxrruntimeprovidersnapshot"
+    },
+    {
+      "name": "CameraConfig",
+      "source": "config/types.d.ts",
+      "reference": "/reference/config-types#cameraconfig"
+    },
+    {
+      "name": "CameraFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#camerafacade"
+    },
+    {
+      "name": "CameraState",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#camerastate"
+    },
+    {
+      "name": "CapabilityFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#capabilityfacade"
+    },
+    {
+      "name": "CapabilityState",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#capabilitystate"
+    },
+    {
+      "name": "CapabilitySummary",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#capabilitysummary"
+    },
+    {
+      "name": "CerebroEngine",
+      "source": "core/CerebroEngine.d.ts",
+      "reference": "/reference/core-cerebro-engine#cerebroengine"
+    },
+    {
+      "name": "CerebroError",
+      "source": "diagnostics/CerebroError.d.ts",
+      "reference": "/reference/diagnostics-cerebro-error#cerebroerror"
+    },
+    {
+      "name": "CerebroErrorPayload",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#cerebroerrorpayload"
+    },
+    {
+      "name": "ComputeFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#computefacade"
+    },
+    {
+      "name": "ComputeProvider",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeprovider"
+    },
+    {
+      "name": "ComputeProviderDispatchContext",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeproviderdispatchcontext"
+    },
+    {
+      "name": "ComputeProviderDispatchMetrics",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeproviderdispatchmetrics"
+    },
+    {
+      "name": "ComputeProviderDispatchMetricsSnapshot",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeproviderdispatchmetricssnapshot"
+    },
+    {
+      "name": "ComputeProviderDispatchResult",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeproviderdispatchresult"
+    },
+    {
+      "name": "ComputeProviderDispatchResultSnapshot",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeproviderdispatchresultsnapshot"
+    },
+    {
+      "name": "ComputeProviderResourceContext",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeproviderresourcecontext"
+    },
+    {
+      "name": "ComputeProviderRuntimeViewContext",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeproviderruntimeviewcontext"
+    },
+    {
+      "name": "ComputeResourceAccess",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeresourceaccess"
+    },
+    {
+      "name": "ComputeResourceBindingLifecycleContext",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeresourcebindinglifecyclecontext"
+    },
+    {
+      "name": "ComputeResourceDefinition",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeresourcedefinition"
+    },
+    {
+      "name": "ComputeResourceKind",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeresourcekind"
+    },
+    {
+      "name": "ComputeResourceSnapshot",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeresourcesnapshot"
+    },
+    {
+      "name": "ComputeState",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computestate"
+    },
+    {
+      "name": "ComputeTaskBackend",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskbackend"
+    },
+    {
+      "name": "ComputeTaskDefinition",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskdefinition"
+    },
+    {
+      "name": "ComputeTaskDispatchBindingDefinition",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskdispatchbindingdefinition"
+    },
+    {
+      "name": "ComputeTaskDispatchBindingSnapshot",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskdispatchbindingsnapshot"
+    },
+    {
+      "name": "ComputeTaskDispatchDefinition",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskdispatchdefinition"
+    },
+    {
+      "name": "ComputeTaskDispatchSnapshot",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskdispatchsnapshot"
+    },
+    {
+      "name": "ComputeTaskResourceBindingDefinition",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskresourcebindingdefinition"
+    },
+    {
+      "name": "ComputeTaskResourceBindingSnapshot",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskresourcebindingsnapshot"
+    },
+    {
+      "name": "ComputeTaskRunContext",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskruncontext"
+    },
+    {
+      "name": "ComputeTaskRuntimeBindingContext",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskruntimebindingcontext"
+    },
+    {
+      "name": "ComputeTaskRuntimeBindingDefinition",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskruntimebindingdefinition"
+    },
+    {
+      "name": "ComputeTaskRuntimeBindingKind",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskruntimebindingkind"
+    },
+    {
+      "name": "ComputeTaskRuntimeBindingSnapshot",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskruntimebindingsnapshot"
+    },
+    {
+      "name": "ComputeTaskSnapshot",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetasksnapshot"
+    },
+    {
+      "name": "ComputeTaskStatus",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetaskstatus"
+    },
+    {
+      "name": "ComputeTextureExtent",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computetextureextent"
+    },
+    {
+      "name": "ComputeWorkgroupCount",
+      "source": "compute/types.d.ts",
+      "reference": "/reference/compute-types#computeworkgroupcount"
+    },
+    {
+      "name": "ControlsConfig",
+      "source": "config/types.d.ts",
+      "reference": "/reference/config-types#controlsconfig"
+    },
+    {
+      "name": "createBasicComputeProvider",
+      "source": "compute/BasicComputeProvider.d.ts",
+      "reference": "/reference/compute-basic-compute-provider#createbasiccomputeprovider"
+    },
+    {
+      "name": "createBasicPhysicsProvider",
+      "source": "physics/BasicPhysicsProvider.d.ts",
+      "reference": "/reference/physics-basic-physics-provider#createbasicphysicsprovider"
+    },
+    {
+      "name": "createBasicTSLProvider",
+      "source": "tsl/BasicTSLProvider.d.ts",
+      "reference": "/reference/tsl-basic-tslprovider#createbasictslprovider"
+    },
+    {
+      "name": "createBasicWebGPUPostFXProvider",
+      "source": "postfx/BasicWebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-basic-web-gpupost-fxprovider#createbasicwebgpupostfxprovider"
+    },
+    {
+      "name": "createBasicXRRuntimeProvider",
+      "source": "xr/BasicXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-basic-xrruntime-provider#createbasicxrruntimeprovider"
+    },
+    {
+      "name": "createRapierPhysicsProvider",
+      "source": "physics/RapierPhysicsProvider.d.ts",
+      "reference": "/reference/physics-rapier-physics-provider#createrapierphysicsprovider"
+    },
+    {
+      "name": "createThreeTSLProvider",
+      "source": "tsl/ThreeTSLProvider.d.ts",
+      "reference": "/reference/tsl-three-tslprovider#createthreetslprovider"
+    },
+    {
+      "name": "createWebGPUComputeProvider",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#createwebgpucomputeprovider"
+    },
+    {
+      "name": "createWebGPUPostFXProvider",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#createwebgpupostfxprovider"
+    },
+    {
+      "name": "createWebXRRuntimeProvider",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#createwebxrruntimeprovider"
+    },
+    {
+      "name": "DataTextureRegistrationOptions",
+      "source": "textures/types.d.ts",
+      "reference": "/reference/textures-types#datatextureregistrationoptions"
+    },
+    {
+      "name": "DebugAssetPipelineState",
+      "source": "debug/types.d.ts",
+      "reference": "/reference/debug-types#debugassetpipelinestate"
+    },
+    {
+      "name": "DebugCounterState",
+      "source": "debug/types.d.ts",
+      "reference": "/reference/debug-types#debugcounterstate"
+    },
+    {
+      "name": "DebugFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#debugfacade"
+    },
+    {
+      "name": "DebugPanelState",
+      "source": "debug/types.d.ts",
+      "reference": "/reference/debug-types#debugpanelstate"
+    },
+    {
+      "name": "DiagnosticContext",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#diagnosticcontext"
+    },
+    {
+      "name": "DiagnosticDegradationRecord",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#diagnosticdegradationrecord"
+    },
+    {
+      "name": "DiagnosticEventPayload",
+      "source": "events/event-map.d.ts",
+      "reference": "/reference/events-event-map#diagnosticeventpayload"
+    },
+    {
+      "name": "DiagnosticRecord",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#diagnosticrecord"
+    },
+    {
+      "name": "DiagnosticsConfig",
+      "source": "config/types.d.ts",
+      "reference": "/reference/config-types#diagnosticsconfig"
+    },
+    {
+      "name": "DiagnosticsFacade",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#diagnosticsfacade"
+    },
+    {
+      "name": "DiagnosticsRuntimeState",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#diagnosticsruntimestate"
+    },
+    {
+      "name": "DiagnosticsSnapshot",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#diagnosticssnapshot"
+    },
+    {
+      "name": "DistanceMeasurementSnapshot",
+      "source": "measurement/types.d.ts",
+      "reference": "/reference/measurement-types#distancemeasurementsnapshot"
+    },
+    {
+      "name": "EngineConfig",
+      "source": "config/types.d.ts",
+      "reference": "/reference/config-types#engineconfig"
+    },
+    {
+      "name": "EngineContainer",
+      "source": "core/types.d.ts",
+      "reference": "/reference/core-types#enginecontainer"
+    },
+    {
+      "name": "EngineEventMap",
+      "source": "events/event-map.d.ts",
+      "reference": "/reference/events-event-map#engineeventmap"
+    },
+    {
+      "name": "EngineOptions",
+      "source": "config/types.d.ts",
+      "reference": "/reference/config-types#engineoptions"
+    },
+    {
+      "name": "EngineRuntimeState",
+      "source": "core/types.d.ts",
+      "reference": "/reference/core-types#engineruntimestate"
+    },
+    {
+      "name": "EnvironmentFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#environmentfacade"
+    },
+    {
+      "name": "EnvironmentState",
+      "source": "environment/types.d.ts",
+      "reference": "/reference/environment-types#environmentstate"
+    },
+    {
+      "name": "EnvironmentSummary",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#environmentsummary"
+    },
+    {
+      "name": "EventFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#eventfacade"
+    },
+    {
+      "name": "EventHandler",
+      "source": "events/event-types.d.ts",
+      "reference": "/reference/events-event-types#eventhandler"
+    },
+    {
+      "name": "EventKey",
+      "source": "events/event-types.d.ts",
+      "reference": "/reference/events-event-types#eventkey"
+    },
+    {
+      "name": "ExportArtifact",
+      "source": "exporters/types.d.ts",
+      "reference": "/reference/exporters-types#exportartifact"
+    },
+    {
+      "name": "ExportArtifactKind",
+      "source": "exporters/types.d.ts",
+      "reference": "/reference/exporters-types#exportartifactkind"
+    },
+    {
+      "name": "ExporterFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#exporterfacade"
+    },
+    {
+      "name": "ExporterState",
+      "source": "exporters/types.d.ts",
+      "reference": "/reference/exporters-types#exporterstate"
+    },
+    {
+      "name": "FeatureConfig",
+      "source": "config/feature-types.d.ts",
+      "reference": "/reference/config-feature-types#featureconfig"
+    },
+    {
+      "name": "FeatureConfigSummary",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#featureconfigsummary"
+    },
+    {
+      "name": "FeatureName",
+      "source": "config/feature-types.d.ts",
+      "reference": "/reference/config-feature-types#featurename"
+    },
+    {
+      "name": "FeatureToggleConfig",
+      "source": "config/feature-types.d.ts",
+      "reference": "/reference/config-feature-types#featuretoggleconfig"
+    },
+    {
+      "name": "FrameTickPayload",
+      "source": "time/types.d.ts",
+      "reference": "/reference/time-types#frametickpayload"
+    },
+    {
+      "name": "GizmoFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#gizmofacade"
+    },
+    {
+      "name": "GizmoMode",
+      "source": "gizmo/types.d.ts",
+      "reference": "/reference/gizmo-types#gizmomode"
+    },
+    {
+      "name": "GizmoSpace",
+      "source": "gizmo/types.d.ts",
+      "reference": "/reference/gizmo-types#gizmospace"
+    },
+    {
+      "name": "GizmoState",
+      "source": "gizmo/types.d.ts",
+      "reference": "/reference/gizmo-types#gizmostate"
+    },
+    {
+      "name": "HelperFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#helperfacade"
+    },
+    {
+      "name": "HighlightFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#highlightfacade"
+    },
+    {
+      "name": "HighlightState",
+      "source": "highlight/types.d.ts",
+      "reference": "/reference/highlight-types#highlightstate"
+    },
+    {
+      "name": "InspectorFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#inspectorfacade"
+    },
+    {
+      "name": "InspectorMaterialSnapshot",
+      "source": "inspector/types.d.ts",
+      "reference": "/reference/inspector-types#inspectormaterialsnapshot"
+    },
+    {
+      "name": "InspectorObjectSnapshot",
+      "source": "inspector/types.d.ts",
+      "reference": "/reference/inspector-types#inspectorobjectsnapshot"
+    },
+    {
+      "name": "InspectorState",
+      "source": "inspector/types.d.ts",
+      "reference": "/reference/inspector-types#inspectorstate"
+    },
+    {
+      "name": "InspectorTextureSnapshot",
+      "source": "inspector/types.d.ts",
+      "reference": "/reference/inspector-types#inspectortexturesnapshot"
+    },
+    {
+      "name": "InteractionHitSnapshot",
+      "source": "interaction/types.d.ts",
+      "reference": "/reference/interaction-types#interactionhitsnapshot"
+    },
+    {
+      "name": "LifecyclePhase",
+      "source": "lifecycle/types.d.ts",
+      "reference": "/reference/lifecycle-types#lifecyclephase"
+    },
+    {
+      "name": "LogLevel",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#loglevel"
+    },
+    {
+      "name": "MaterialFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#materialfacade"
+    },
+    {
+      "name": "MaterialOverrideSnapshot",
+      "source": "materials/types.d.ts",
+      "reference": "/reference/materials-types#materialoverridesnapshot"
+    },
+    {
+      "name": "MaterialState",
+      "source": "materials/types.d.ts",
+      "reference": "/reference/materials-types#materialstate"
+    },
+    {
+      "name": "MeasurementFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#measurementfacade"
+    },
+    {
+      "name": "MeasurementKind",
+      "source": "measurement/types.d.ts",
+      "reference": "/reference/measurement-types#measurementkind"
+    },
+    {
+      "name": "MeasurementPointInput",
+      "source": "measurement/types.d.ts",
+      "reference": "/reference/measurement-types#measurementpointinput"
+    },
+    {
+      "name": "MeasurementPointSnapshot",
+      "source": "measurement/types.d.ts",
+      "reference": "/reference/measurement-types#measurementpointsnapshot"
+    },
+    {
+      "name": "MeasurementSnapshot",
+      "source": "measurement/types.d.ts",
+      "reference": "/reference/measurement-types#measurementsnapshot"
+    },
+    {
+      "name": "MeasurementState",
+      "source": "measurement/types.d.ts",
+      "reference": "/reference/measurement-types#measurementstate"
+    },
+    {
+      "name": "MediaTextureRegistrationOptions",
+      "source": "textures/types.d.ts",
+      "reference": "/reference/textures-types#mediatextureregistrationoptions"
+    },
+    {
+      "name": "ModelBoundsPayload",
+      "source": "events/event-map.d.ts",
+      "reference": "/reference/events-event-map#modelboundspayload"
+    },
+    {
+      "name": "ModelLoadErrorPayload",
+      "source": "events/event-map.d.ts",
+      "reference": "/reference/events-event-map#modelloaderrorpayload"
+    },
+    {
+      "name": "ModelLoadProgressPayload",
+      "source": "events/event-map.d.ts",
+      "reference": "/reference/events-event-map#modelloadprogresspayload"
+    },
+    {
+      "name": "ModelLoadStartPayload",
+      "source": "events/event-map.d.ts",
+      "reference": "/reference/events-event-map#modelloadstartpayload"
+    },
+    {
+      "name": "NativeWebGPUDevice",
+      "source": "render/native-types.d.ts",
+      "reference": "/reference/render-native-types#nativewebgpudevice"
+    },
+    {
+      "name": "NativeWebXRRuntime",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#nativewebxrruntime"
+    },
+    {
+      "name": "NativeWebXRSession",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#nativewebxrsession"
+    },
+    {
+      "name": "OverlayAnchorKind",
+      "source": "overlay/types.d.ts",
+      "reference": "/reference/overlay-types#overlayanchorkind"
+    },
+    {
+      "name": "OverlayAnchorSnapshot",
+      "source": "overlay/types.d.ts",
+      "reference": "/reference/overlay-types#overlayanchorsnapshot"
+    },
+    {
+      "name": "OverlayCreateOptions",
+      "source": "overlay/types.d.ts",
+      "reference": "/reference/overlay-types#overlaycreateoptions"
+    },
+    {
+      "name": "OverlayFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#overlayfacade"
+    },
+    {
+      "name": "OverlayLayerKind",
+      "source": "overlay/types.d.ts",
+      "reference": "/reference/overlay-types#overlaylayerkind"
+    },
+    {
+      "name": "OverlayPoint3DInput",
+      "source": "overlay/types.d.ts",
+      "reference": "/reference/overlay-types#overlaypoint3dinput"
+    },
+    {
+      "name": "OverlayScreenPointInput",
+      "source": "overlay/types.d.ts",
+      "reference": "/reference/overlay-types#overlayscreenpointinput"
+    },
+    {
+      "name": "OverlaySnapshot",
+      "source": "overlay/types.d.ts",
+      "reference": "/reference/overlay-types#overlaysnapshot"
+    },
+    {
+      "name": "OverlayState",
+      "source": "overlay/types.d.ts",
+      "reference": "/reference/overlay-types#overlaystate"
+    },
+    {
+      "name": "OverlayUpdateOptions",
+      "source": "overlay/types.d.ts",
+      "reference": "/reference/overlay-types#overlayupdateoptions"
+    },
+    {
+      "name": "PerformanceFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#performancefacade"
+    },
+    {
+      "name": "PerformanceProfilerState",
+      "source": "performance/types.d.ts",
+      "reference": "/reference/performance-types#performanceprofilerstate"
+    },
+    {
+      "name": "PerformanceRenderInfoSnapshot",
+      "source": "performance/types.d.ts",
+      "reference": "/reference/performance-types#performancerenderinfosnapshot"
+    },
+    {
+      "name": "PhysicsBackendDefinition",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbackenddefinition"
+    },
+    {
+      "name": "PhysicsBackendKind",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbackendkind"
+    },
+    {
+      "name": "PhysicsBackendLifecycleContext",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbackendlifecyclecontext"
+    },
+    {
+      "name": "PhysicsBackendSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbackendsnapshot"
+    },
+    {
+      "name": "PhysicsBodyActivationDefinition",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodyactivationdefinition"
+    },
+    {
+      "name": "PhysicsBodyActivationSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodyactivationsnapshot"
+    },
+    {
+      "name": "PhysicsBodyDefinition",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodydefinition"
+    },
+    {
+      "name": "PhysicsBodyFilterDefinition",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodyfilterdefinition"
+    },
+    {
+      "name": "PhysicsBodyFilterSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodyfiltersnapshot"
+    },
+    {
+      "name": "PhysicsBodyMaterialDefinition",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodymaterialdefinition"
+    },
+    {
+      "name": "PhysicsBodyMaterialSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodymaterialsnapshot"
+    },
+    {
+      "name": "PhysicsBodyProviderStateSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodyproviderstatesnapshot"
+    },
+    {
+      "name": "PhysicsBodyRuntimeBindingContext",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodyruntimebindingcontext"
+    },
+    {
+      "name": "PhysicsBodyRuntimeBindingSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodyruntimebindingsnapshot"
+    },
+    {
+      "name": "PhysicsBodyShapeDefinition",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodyshapedefinition"
+    },
+    {
+      "name": "PhysicsBodyShapeKind",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodyshapekind"
+    },
+    {
+      "name": "PhysicsBodyShapeSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodyshapesnapshot"
+    },
+    {
+      "name": "PhysicsBodySnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodysnapshot"
+    },
+    {
+      "name": "PhysicsBodyTransformSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodytransformsnapshot"
+    },
+    {
+      "name": "PhysicsBodyType",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsbodytype"
+    },
+    {
+      "name": "PhysicsContactEventSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicscontacteventsnapshot"
+    },
+    {
+      "name": "PhysicsDebugLineSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsdebuglinesnapshot"
+    },
+    {
+      "name": "PhysicsFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#physicsfacade"
+    },
+    {
+      "name": "PhysicsGravityVector",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsgravityvector"
+    },
+    {
+      "name": "PhysicsProvider",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsprovider"
+    },
+    {
+      "name": "PhysicsProviderBodyContext",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsproviderbodycontext"
+    },
+    {
+      "name": "PhysicsProviderBodyState",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsproviderbodystate"
+    },
+    {
+      "name": "PhysicsProviderBodyTransformUpdate",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsproviderbodytransformupdate"
+    },
+    {
+      "name": "PhysicsProviderContactEvent",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsprovidercontactevent"
+    },
+    {
+      "name": "PhysicsProviderContactPhase",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsprovidercontactphase"
+    },
+    {
+      "name": "PhysicsProviderDebugLine",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsproviderdebugline"
+    },
+    {
+      "name": "PhysicsProviderStepContext",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsproviderstepcontext"
+    },
+    {
+      "name": "PhysicsProviderStepMetrics",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsproviderstepmetrics"
+    },
+    {
+      "name": "PhysicsProviderStepResult",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsproviderstepresult"
+    },
+    {
+      "name": "PhysicsProviderWorldContext",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsproviderworldcontext"
+    },
+    {
+      "name": "PhysicsState",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsstate"
+    },
+    {
+      "name": "PhysicsStepMetricsSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsstepmetricssnapshot"
+    },
+    {
+      "name": "PhysicsWorldBackendBindingDefinition",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsworldbackendbindingdefinition"
+    },
+    {
+      "name": "PhysicsWorldBackendBindingSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsworldbackendbindingsnapshot"
+    },
+    {
+      "name": "PhysicsWorldDefinition",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsworlddefinition"
+    },
+    {
+      "name": "PhysicsWorldSimulationDefinition",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsworldsimulationdefinition"
+    },
+    {
+      "name": "PhysicsWorldSimulationSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsworldsimulationsnapshot"
+    },
+    {
+      "name": "PhysicsWorldSnapshot",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsworldsnapshot"
+    },
+    {
+      "name": "PhysicsWorldStartContext",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsworldstartcontext"
+    },
+    {
+      "name": "PhysicsWorldStatus",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsworldstatus"
+    },
+    {
+      "name": "PhysicsWorldStepContext",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsworldstepcontext"
+    },
+    {
+      "name": "PhysicsWorldStopContext",
+      "source": "physics/types.d.ts",
+      "reference": "/reference/physics-types#physicsworldstopcontext"
+    },
+    {
+      "name": "PostProcessingAntiAliasingStyle",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingantialiasingstyle"
+    },
+    {
+      "name": "PostProcessingBloomStyle",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingbloomstyle"
+    },
+    {
+      "name": "PostProcessingFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#postprocessingfacade"
+    },
+    {
+      "name": "PostProcessingOutlineScope",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingoutlinescope"
+    },
+    {
+      "name": "PostProcessingOutlineStyle",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingoutlinestyle"
+    },
+    {
+      "name": "PostProcessingOutputColorSpace",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingoutputcolorspace"
+    },
+    {
+      "name": "PostProcessingOutputStyle",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingoutputstyle"
+    },
+    {
+      "name": "PostProcessingOverrideKey",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingoverridekey"
+    },
+    {
+      "name": "PostProcessingPassOrder",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingpassorder"
+    },
+    {
+      "name": "PostProcessingPreset",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingpreset"
+    },
+    {
+      "name": "PostProcessingQualityProfile",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingqualityprofile"
+    },
+    {
+      "name": "PostProcessingResolutionStrategy",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingresolutionstrategy"
+    },
+    {
+      "name": "PostProcessingSemanticBase",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingsemanticbase"
+    },
+    {
+      "name": "PostProcessingState",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingstate"
+    },
+    {
+      "name": "PostProcessingToneMapping",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingtonemapping"
+    },
+    {
+      "name": "PostProcessingViewMode",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingviewmode"
+    },
+    {
+      "name": "PostProcessingVisualStyle",
+      "source": "postprocessing/types.d.ts",
+      "reference": "/reference/postprocessing-types#postprocessingvisualstyle"
+    },
+    {
+      "name": "RapierPhysicsProviderOptions",
+      "source": "physics/RapierPhysicsProvider.d.ts",
+      "reference": "/reference/physics-rapier-physics-provider#rapierphysicsprovideroptions"
+    },
+    {
+      "name": "RegisteredTextureKind",
+      "source": "textures/types.d.ts",
+      "reference": "/reference/textures-types#registeredtexturekind"
+    },
+    {
+      "name": "RegisteredTextureSnapshot",
+      "source": "textures/types.d.ts",
+      "reference": "/reference/textures-types#registeredtexturesnapshot"
+    },
+    {
+      "name": "RenderBackendKind",
+      "source": "render/types.d.ts",
+      "reference": "/reference/render-types#renderbackendkind"
+    },
+    {
+      "name": "RenderBackendSelectionMode",
+      "source": "render/types.d.ts",
+      "reference": "/reference/render-types#renderbackendselectionmode"
+    },
+    {
+      "name": "RenderBackendSelectionReason",
+      "source": "render/types.d.ts",
+      "reference": "/reference/render-types#renderbackendselectionreason"
+    },
+    {
+      "name": "RenderBackendState",
+      "source": "render/types.d.ts",
+      "reference": "/reference/render-types#renderbackendstate"
+    },
+    {
+      "name": "RenderBackendStrategy",
+      "source": "render/types.d.ts",
+      "reference": "/reference/render-types#renderbackendstrategy"
+    },
+    {
+      "name": "RendererConfig",
+      "source": "config/types.d.ts",
+      "reference": "/reference/config-types#rendererconfig"
+    },
+    {
+      "name": "RenderFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#renderfacade"
+    },
+    {
+      "name": "RenderFeatureSupportMode",
+      "source": "render/types.d.ts",
+      "reference": "/reference/render-types#renderfeaturesupportmode"
+    },
+    {
+      "name": "RenderFeatureSupportState",
+      "source": "render/types.d.ts",
+      "reference": "/reference/render-types#renderfeaturesupportstate"
+    },
+    {
+      "name": "ResourceLoadSummary",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#resourceloadsummary"
+    },
+    {
+      "name": "SCENE_SERIALIZATION_SCHEMA_VERSION",
+      "source": "scene/serialization.d.ts",
+      "reference": "/reference/scene-serialization#scene_serialization_schema_version"
+    },
+    {
+      "name": "SceneBoundsSnapshot",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#sceneboundssnapshot"
+    },
+    {
+      "name": "SceneDiagnosticsSummary",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#scenediagnosticssummary"
+    },
+    {
+      "name": "SceneFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#scenefacade"
+    },
+    {
+      "name": "SceneJsonExportOptions",
+      "source": "exporters/types.d.ts",
+      "reference": "/reference/exporters-types#scenejsonexportoptions"
+    },
+    {
+      "name": "SceneObjectSnapshot",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#sceneobjectsnapshot"
+    },
+    {
+      "name": "SceneSerializationGeometrySnapshot",
+      "source": "scene/serialization.d.ts",
+      "reference": "/reference/scene-serialization#sceneserializationgeometrysnapshot"
+    },
+    {
+      "name": "SceneSerializationJsonObject",
+      "source": "scene/serialization.d.ts",
+      "reference": "/reference/scene-serialization#sceneserializationjsonobject"
+    },
+    {
+      "name": "SceneSerializationJsonValue",
+      "source": "scene/serialization.d.ts",
+      "reference": "/reference/scene-serialization#sceneserializationjsonvalue"
+    },
+    {
+      "name": "SceneSerializationMaterialSnapshot",
+      "source": "scene/serialization.d.ts",
+      "reference": "/reference/scene-serialization#sceneserializationmaterialsnapshot"
+    },
+    {
+      "name": "SceneSerializationObjectSnapshot",
+      "source": "scene/serialization.d.ts",
+      "reference": "/reference/scene-serialization#sceneserializationobjectsnapshot"
+    },
+    {
+      "name": "SceneSerializationPlatformStateSnapshot",
+      "source": "scene/serialization.d.ts",
+      "reference": "/reference/scene-serialization#sceneserializationplatformstatesnapshot"
+    },
+    {
+      "name": "SceneSerializationSnapshot",
+      "source": "scene/serialization.d.ts",
+      "reference": "/reference/scene-serialization#sceneserializationsnapshot"
+    },
+    {
+      "name": "SceneSerializationTransformSnapshot",
+      "source": "scene/serialization.d.ts",
+      "reference": "/reference/scene-serialization#sceneserializationtransformsnapshot"
+    },
+    {
+      "name": "SceneSummary",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#scenesummary"
+    },
+    {
+      "name": "SDK_VERSION",
+      "source": "core/constants.d.ts",
+      "reference": "/reference/core-constants#sdk_version"
+    },
+    {
+      "name": "SelectionFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#selectionfacade"
+    },
+    {
+      "name": "SelectionSnapshot",
+      "source": "interaction/types.d.ts",
+      "reference": "/reference/interaction-types#selectionsnapshot"
+    },
+    {
+      "name": "ShadowFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#shadowfacade"
+    },
+    {
+      "name": "ShadowObjectSnapshot",
+      "source": "shadow/types.d.ts",
+      "reference": "/reference/shadow-types#shadowobjectsnapshot"
+    },
+    {
+      "name": "ShadowQualityPreset",
+      "source": "shadow/types.d.ts",
+      "reference": "/reference/shadow-types#shadowqualitypreset"
+    },
+    {
+      "name": "ShadowState",
+      "source": "shadow/types.d.ts",
+      "reference": "/reference/shadow-types#shadowstate"
+    },
+    {
+      "name": "SUPPORTED_MODEL_EXTENSIONS",
+      "source": "assets/types.d.ts",
+      "reference": "/reference/assets-types#supported_model_extensions"
+    },
+    {
+      "name": "SupportedModelExtension",
+      "source": "assets/types.d.ts",
+      "reference": "/reference/assets-types#supportedmodelextension"
+    },
+    {
+      "name": "TextureChannel",
+      "source": "textures/types.d.ts",
+      "reference": "/reference/textures-types#texturechannel"
+    },
+    {
+      "name": "TextureFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#texturefacade"
+    },
+    {
+      "name": "TextureOverrideSnapshot",
+      "source": "textures/types.d.ts",
+      "reference": "/reference/textures-types#textureoverridesnapshot"
+    },
+    {
+      "name": "TextureState",
+      "source": "textures/types.d.ts",
+      "reference": "/reference/textures-types#texturestate"
+    },
+    {
+      "name": "ThreeTSLProvider",
+      "source": "tsl/ThreeTSLProvider.d.ts",
+      "reference": "/reference/tsl-three-tslprovider#threetslprovider"
+    },
+    {
+      "name": "ThreeTSLProviderOptions",
+      "source": "tsl/ThreeTSLProvider.d.ts",
+      "reference": "/reference/tsl-three-tslprovider#threetslprovideroptions"
+    },
+    {
+      "name": "ThreeTSLProviderSnapshot",
+      "source": "tsl/ThreeTSLProvider.d.ts",
+      "reference": "/reference/tsl-three-tslprovider#threetslprovidersnapshot"
+    },
+    {
+      "name": "TimeFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#timefacade"
+    },
+    {
+      "name": "TimeState",
+      "source": "time/types.d.ts",
+      "reference": "/reference/time-types#timestate"
+    },
+    {
+      "name": "TransformFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#transformfacade"
+    },
+    {
+      "name": "TransformInput",
+      "source": "scene/types.d.ts",
+      "reference": "/reference/scene-types#transforminput"
+    },
+    {
+      "name": "TSLFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#tslfacade"
+    },
+    {
+      "name": "TSLGraphActivationContext",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslgraphactivationcontext"
+    },
+    {
+      "name": "TSLGraphBackend",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslgraphbackend"
+    },
+    {
+      "name": "TSLGraphDeactivationContext",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslgraphdeactivationcontext"
+    },
+    {
+      "name": "TSLGraphDefinition",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslgraphdefinition"
+    },
+    {
+      "name": "TSLGraphNodeDefinition",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslgraphnodedefinition"
+    },
+    {
+      "name": "TSLGraphNodeKind",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslgraphnodekind"
+    },
+    {
+      "name": "TSLGraphNodeSnapshot",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslgraphnodesnapshot"
+    },
+    {
+      "name": "TSLGraphRuntimeBindingContext",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslgraphruntimebindingcontext"
+    },
+    {
+      "name": "TSLGraphRuntimeBindingDefinition",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslgraphruntimebindingdefinition"
+    },
+    {
+      "name": "TSLGraphRuntimeBindingSnapshot",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslgraphruntimebindingsnapshot"
+    },
+    {
+      "name": "TSLGraphSnapshot",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslgraphsnapshot"
+    },
+    {
+      "name": "TSLGraphStatus",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslgraphstatus"
+    },
+    {
+      "name": "TSLMaterialBindingDefinition",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslmaterialbindingdefinition"
+    },
+    {
+      "name": "TSLMaterialBindingSnapshot",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslmaterialbindingsnapshot"
+    },
+    {
+      "name": "TSLObjectTransformSnapshot",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslobjecttransformsnapshot"
+    },
+    {
+      "name": "TSLProvider",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslprovider"
+    },
+    {
+      "name": "TSLProviderActivationMetrics",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslprovideractivationmetrics"
+    },
+    {
+      "name": "TSLProviderActivationMetricsSnapshot",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslprovideractivationmetricssnapshot"
+    },
+    {
+      "name": "TSLProviderActivationResult",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslprovideractivationresult"
+    },
+    {
+      "name": "TSLProviderActivationResultSnapshot",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslprovideractivationresultsnapshot"
+    },
+    {
+      "name": "TSLProviderApplyContext",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslproviderapplycontext"
+    },
+    {
+      "name": "TSLProviderDisposeContext",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslproviderdisposecontext"
+    },
+    {
+      "name": "TSLProviderGraphContext",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslprovidergraphcontext"
+    },
+    {
+      "name": "TSLProviderMaterialOverrideContext",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslprovidermaterialoverridecontext"
+    },
+    {
+      "name": "TSLState",
+      "source": "tsl/types.d.ts",
+      "reference": "/reference/tsl-types#tslstate"
+    },
+    {
+      "name": "ViewportDiagnosticsState",
+      "source": "diagnostics/types.d.ts",
+      "reference": "/reference/diagnostics-types#viewportdiagnosticsstate"
+    },
+    {
+      "name": "ViewportState",
+      "source": "render/types.d.ts",
+      "reference": "/reference/render-types#viewportstate"
+    },
+    {
+      "name": "WebGPUComputeBindGroup",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputebindgroup"
+    },
+    {
+      "name": "WebGPUComputeBindGroupDescriptor",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputebindgroupdescriptor"
+    },
+    {
+      "name": "WebGPUComputeBindGroupEntry",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputebindgroupentry"
+    },
+    {
+      "name": "WebGPUComputeBindGroupLayout",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputebindgrouplayout"
+    },
+    {
+      "name": "WebGPUComputeBindGroupLayoutDescriptor",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputebindgrouplayoutdescriptor"
+    },
+    {
+      "name": "WebGPUComputeBindGroupLayoutEntry",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputebindgrouplayoutentry"
+    },
+    {
+      "name": "WebGPUComputeBindGroupRuntime",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputebindgroupruntime"
+    },
+    {
+      "name": "WebGPUComputeBindingResource",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputebindingresource"
+    },
+    {
+      "name": "WebGPUComputeBuffer",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputebuffer"
+    },
+    {
+      "name": "WebGPUComputeBufferBinding",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputebufferbinding"
+    },
+    {
+      "name": "WebGPUComputeBufferDescriptor",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputebufferdescriptor"
+    },
+    {
+      "name": "WebGPUComputeCommandBuffer",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputecommandbuffer"
+    },
+    {
+      "name": "WebGPUComputeCommandEncoder",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputecommandencoder"
+    },
+    {
+      "name": "WebGPUComputeCommandEncoderDescriptor",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputecommandencoderdescriptor"
+    },
+    {
+      "name": "WebGPUComputeErrorScopeFilter",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputeerrorscopefilter"
+    },
+    {
+      "name": "WebGPUComputeGPUError",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputegpuerror"
+    },
+    {
+      "name": "WebGPUComputePassDescriptor",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputepassdescriptor"
+    },
+    {
+      "name": "WebGPUComputePassEncoder",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputepassencoder"
+    },
+    {
+      "name": "WebGPUComputePipeline",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputepipeline"
+    },
+    {
+      "name": "WebGPUComputePipelineDescriptor",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputepipelinedescriptor"
+    },
+    {
+      "name": "WebGPUComputePipelineLayout",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputepipelinelayout"
+    },
+    {
+      "name": "WebGPUComputePipelineLayoutDescriptor",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputepipelinelayoutdescriptor"
+    },
+    {
+      "name": "WebGPUComputeProviderDevice",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputeproviderdevice"
+    },
+    {
+      "name": "WebGPUComputeProviderDispatchPipelineRuntime",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputeproviderdispatchpipelineruntime"
+    },
+    {
+      "name": "WebGPUComputeProviderDispatchRuntimeContext",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputeproviderdispatchruntimecontext"
+    },
+    {
+      "name": "WebGPUComputeProviderOptions",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputeprovideroptions"
+    },
+    {
+      "name": "WebGPUComputeProviderResourceRuntime",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputeproviderresourceruntime"
+    },
+    {
+      "name": "WebGPUComputeProviderRuntimeMetrics",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputeproviderruntimemetrics"
+    },
+    {
+      "name": "WebGPUComputeProviderRuntimeView",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputeproviderruntimeview"
+    },
+    {
+      "name": "WebGPUComputeQueue",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputequeue"
+    },
+    {
+      "name": "WebGPUComputeShaderModule",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputeshadermodule"
+    },
+    {
+      "name": "WebGPUComputeShaderModuleDescriptor",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputeshadermoduledescriptor"
+    },
+    {
+      "name": "WebGPUComputeTexture",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputetexture"
+    },
+    {
+      "name": "WebGPUComputeTextureDescriptor",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputetexturedescriptor"
+    },
+    {
+      "name": "WebGPUComputeTextureView",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputetextureview"
+    },
+    {
+      "name": "WebGPUComputeTextureViewDescriptor",
+      "source": "compute/WebGPUComputeProvider.d.ts",
+      "reference": "/reference/compute-web-gpucompute-provider#webgpucomputetextureviewdescriptor"
+    },
+    {
+      "name": "WebGPUPostFXBackend",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxbackend"
+    },
+    {
+      "name": "WebGPUPostFXBlendComponent",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxblendcomponent"
+    },
+    {
+      "name": "WebGPUPostFXBlendState",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxblendstate"
+    },
+    {
+      "name": "WebGPUPostFXColorTargetState",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxcolortargetstate"
+    },
+    {
+      "name": "WebGPUPostFXCommandBuffer",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxcommandbuffer"
+    },
+    {
+      "name": "WebGPUPostFXCommandEncoder",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxcommandencoder"
+    },
+    {
+      "name": "WebGPUPostFXCommandEncoderDescriptor",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxcommandencoderdescriptor"
+    },
+    {
+      "name": "WebGPUPostFXComputePassDescriptor",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxcomputepassdescriptor"
+    },
+    {
+      "name": "WebGPUPostFXComputePassEncoder",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxcomputepassencoder"
+    },
+    {
+      "name": "WebGPUPostFXComputePipeline",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxcomputepipeline"
+    },
+    {
+      "name": "WebGPUPostFXComputePipelineDescriptor",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxcomputepipelinedescriptor"
+    },
+    {
+      "name": "WebGPUPostFXDepthStencilState",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxdepthstencilstate"
+    },
+    {
+      "name": "WebGPUPostFXEffectDefinition",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxeffectdefinition"
+    },
+    {
+      "name": "WebGPUPostFXEffectDisableContext",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxeffectdisablecontext"
+    },
+    {
+      "name": "WebGPUPostFXEffectEnableContext",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxeffectenablecontext"
+    },
+    {
+      "name": "WebGPUPostFXEffectPipelineBindingDefinition",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxeffectpipelinebindingdefinition"
+    },
+    {
+      "name": "WebGPUPostFXEffectPipelineBindingSnapshot",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxeffectpipelinebindingsnapshot"
+    },
+    {
+      "name": "WebGPUPostFXEffectPostProcessingBindingDefinition",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxeffectpostprocessingbindingdefinition"
+    },
+    {
+      "name": "WebGPUPostFXEffectPostProcessingBindingSnapshot",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxeffectpostprocessingbindingsnapshot"
+    },
+    {
+      "name": "WebGPUPostFXEffectSnapshot",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxeffectsnapshot"
+    },
+    {
+      "name": "WebGPUPostFXEffectStatus",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxeffectstatus"
+    },
+    {
+      "name": "WebGPUPostFXErrorScopeFilter",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxerrorscopefilter"
+    },
+    {
+      "name": "WebGPUPostFXFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#webgpupostfxfacade"
+    },
+    {
+      "name": "WebGPUPostFXGPUError",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxgpuerror"
+    },
+    {
+      "name": "WebGPUPostFXPipelineBlendMode",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxpipelineblendmode"
+    },
+    {
+      "name": "WebGPUPostFXPipelineDefinition",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxpipelinedefinition"
+    },
+    {
+      "name": "WebGPUPostFXPipelineKind",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxpipelinekind"
+    },
+    {
+      "name": "WebGPUPostFXPipelineLifecycleContext",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxpipelinelifecyclecontext"
+    },
+    {
+      "name": "WebGPUPostFXPipelineProviderDescriptorDefinition",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxpipelineproviderdescriptordefinition"
+    },
+    {
+      "name": "WebGPUPostFXPipelineProviderDescriptorSnapshot",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxpipelineproviderdescriptorsnapshot"
+    },
+    {
+      "name": "WebGPUPostFXPipelineSnapshot",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxpipelinesnapshot"
+    },
+    {
+      "name": "WebGPUPostFXPipelineStage",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxpipelinestage"
+    },
+    {
+      "name": "WebGPUPostFXPostProcessingBindingKind",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxpostprocessingbindingkind"
+    },
+    {
+      "name": "WebGPUPostFXPostProcessingBindingValue",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxpostprocessingbindingvalue"
+    },
+    {
+      "name": "WebGPUPostFXProvider",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxprovider"
+    },
+    {
+      "name": "WebGPUPostFXProviderApplyMetrics",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxproviderapplymetrics"
+    },
+    {
+      "name": "WebGPUPostFXProviderApplyMetricsSnapshot",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxproviderapplymetricssnapshot"
+    },
+    {
+      "name": "WebGPUPostFXProviderApplyResult",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxproviderapplyresult"
+    },
+    {
+      "name": "WebGPUPostFXProviderApplyResultSnapshot",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxproviderapplyresultsnapshot"
+    },
+    {
+      "name": "WebGPUPostFXProviderDevice",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxproviderdevice"
+    },
+    {
+      "name": "WebGPUPostFXProviderEffectContext",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxprovidereffectcontext"
+    },
+    {
+      "name": "WebGPUPostFXProviderEffectRuntime",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxprovidereffectruntime"
+    },
+    {
+      "name": "WebGPUPostFXProviderOptions",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxprovideroptions"
+    },
+    {
+      "name": "WebGPUPostFXProviderPipelineContext",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxproviderpipelinecontext"
+    },
+    {
+      "name": "WebGPUPostFXProviderPipelineRuntime",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxproviderpipelineruntime"
+    },
+    {
+      "name": "WebGPUPostFXQueue",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxqueue"
+    },
+    {
+      "name": "WebGPUPostFXRenderPassColorAttachment",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxrenderpasscolorattachment"
+    },
+    {
+      "name": "WebGPUPostFXRenderPassDepthStencilAttachment",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxrenderpassdepthstencilattachment"
+    },
+    {
+      "name": "WebGPUPostFXRenderPassDescriptor",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxrenderpassdescriptor"
+    },
+    {
+      "name": "WebGPUPostFXRenderPassEncoder",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxrenderpassencoder"
+    },
+    {
+      "name": "WebGPUPostFXRenderPipeline",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxrenderpipeline"
+    },
+    {
+      "name": "WebGPUPostFXRenderPipelineDescriptor",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxrenderpipelinedescriptor"
+    },
+    {
+      "name": "WebGPUPostFXShaderModule",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxshadermodule"
+    },
+    {
+      "name": "WebGPUPostFXShaderModuleDescriptor",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxshadermoduledescriptor"
+    },
+    {
+      "name": "WebGPUPostFXState",
+      "source": "postfx/types.d.ts",
+      "reference": "/reference/postfx-types#webgpupostfxstate"
+    },
+    {
+      "name": "WebGPUPostFXTextureView",
+      "source": "postfx/WebGPUPostFXProvider.d.ts",
+      "reference": "/reference/postfx-web-gpupost-fxprovider#webgpupostfxtextureview"
+    },
+    {
+      "name": "WebXRRuntime",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#webxrruntime"
+    },
+    {
+      "name": "WebXRRuntimeHitTestSource",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#webxrruntimehittestsource"
+    },
+    {
+      "name": "WebXRRuntimeHitTestSourceOptions",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#webxrruntimehittestsourceoptions"
+    },
+    {
+      "name": "WebXRRuntimeInputSource",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#webxrruntimeinputsource"
+    },
+    {
+      "name": "WebXRRuntimeProviderOptions",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#webxrruntimeprovideroptions"
+    },
+    {
+      "name": "WebXRRuntimeProviderSessionRuntime",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#webxrruntimeprovidersessionruntime"
+    },
+    {
+      "name": "WebXRRuntimeReferenceSpace",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#webxrruntimereferencespace"
+    },
+    {
+      "name": "WebXRRuntimeRenderLoopProbeOptions",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#webxrruntimerenderloopprobeoptions"
+    },
+    {
+      "name": "WebXRRuntimeSession",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#webxrruntimesession"
+    },
+    {
+      "name": "WebXRRuntimeSessionInit",
+      "source": "xr/WebXRRuntimeProvider.d.ts",
+      "reference": "/reference/xr-web-xrruntime-provider#webxrruntimesessioninit"
+    },
+    {
+      "name": "XRCapabilityDefinition",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrcapabilitydefinition"
+    },
+    {
+      "name": "XRCapabilityKind",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrcapabilitykind"
+    },
+    {
+      "name": "XRCapabilityLifecycleContext",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrcapabilitylifecyclecontext"
+    },
+    {
+      "name": "XRCapabilityRuntimeBindingContext",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrcapabilityruntimebindingcontext"
+    },
+    {
+      "name": "XRCapabilitySnapshot",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrcapabilitysnapshot"
+    },
+    {
+      "name": "XRFacade",
+      "source": "core/facades.d.ts",
+      "reference": "/reference/core-facades#xrfacade"
+    },
+    {
+      "name": "XRHitTestEntityType",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrhittestentitytype"
+    },
+    {
+      "name": "XRInputSourceHandedness",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrinputsourcehandedness"
+    },
+    {
+      "name": "XRInputSourceTargetRayMode",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrinputsourcetargetraymode"
+    },
+    {
+      "name": "XRProviderRuntimeBindingContext",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrproviderruntimebindingcontext"
+    },
+    {
+      "name": "XRProviderSessionContext",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrprovidersessioncontext"
+    },
+    {
+      "name": "XRProviderStartMetrics",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrproviderstartmetrics"
+    },
+    {
+      "name": "XRProviderStartMetricsSnapshot",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrproviderstartmetricssnapshot"
+    },
+    {
+      "name": "XRProviderStartResult",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrproviderstartresult"
+    },
+    {
+      "name": "XRProviderStartResultSnapshot",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrproviderstartresultsnapshot"
+    },
+    {
+      "name": "XRReferenceSpaceType",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrreferencespacetype"
+    },
+    {
+      "name": "XRRuntimeProvider",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrruntimeprovider"
+    },
+    {
+      "name": "XRSessionCapabilityBindingDefinition",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrsessioncapabilitybindingdefinition"
+    },
+    {
+      "name": "XRSessionCapabilityBindingSnapshot",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrsessioncapabilitybindingsnapshot"
+    },
+    {
+      "name": "XRSessionDefinition",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrsessiondefinition"
+    },
+    {
+      "name": "XRSessionMode",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrsessionmode"
+    },
+    {
+      "name": "XRSessionRuntimeBindingDefinition",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrsessionruntimebindingdefinition"
+    },
+    {
+      "name": "XRSessionRuntimeBindingSnapshot",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrsessionruntimebindingsnapshot"
+    },
+    {
+      "name": "XRSessionSnapshot",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrsessionsnapshot"
+    },
+    {
+      "name": "XRSessionStartContext",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrsessionstartcontext"
+    },
+    {
+      "name": "XRSessionStatus",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrsessionstatus"
+    },
+    {
+      "name": "XRSessionStopContext",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrsessionstopcontext"
+    },
+    {
+      "name": "XRState",
+      "source": "xr/types.d.ts",
+      "reference": "/reference/xr-types#xrstate"
+    }
+  ],
+  "facades": [
+    {
+      "property": "assets",
+      "type": "AssetFacade",
+      "tutorial": "/guide/models",
+      "members": [
+        "loadLocalModel",
+        "loadModelFromURL",
+        "clear"
+      ]
+    },
+    {
+      "property": "helpers",
+      "type": "HelperFacade",
+      "tutorial": "/guide/helpers",
+      "members": [
+        "setGridVisible",
+        "setAxesVisible"
+      ]
+    },
+    {
+      "property": "capabilities",
+      "type": "CapabilityFacade",
+      "tutorial": "/guide/rendering",
+      "members": [
+        "state",
+        "hasFeature"
+      ]
+    },
+    {
+      "property": "scene",
+      "type": "SceneFacade",
+      "tutorial": "/guide/scene",
+      "members": [
+        "summary",
+        "findByName",
+        "getBoundsByName",
+        "serialize"
+      ]
+    },
+    {
+      "property": "exporters",
+      "type": "ExporterFacade",
+      "tutorial": "/guide/exporting",
+      "members": [
+        "state",
+        "exportSceneJson",
+        "supports"
+      ]
+    },
+    {
+      "property": "camera",
+      "type": "CameraFacade",
+      "tutorial": "/guide/camera",
+      "members": [
+        "state"
+      ]
+    },
+    {
+      "property": "environment",
+      "type": "EnvironmentFacade",
+      "tutorial": "/guide/materials",
+      "members": [
+        "state",
+        "setBackgroundColor",
+        "setBackgroundMapFromURL",
+        "setBackgroundIntensity",
+        "setBackgroundRotationDegrees",
+        "clearBackground",
+        "setEnvironmentMapFromURL",
+        "setEnvironmentIntensity",
+        "setEnvironmentRotationDegrees",
+        "clearEnvironment"
+      ]
+    },
+    {
+      "property": "selection",
+      "type": "SelectionFacade",
+      "tutorial": "/guide/selection",
+      "members": [
+        "current",
+        "selectByName",
+        "clear"
+      ]
+    },
+    {
+      "property": "gizmo",
+      "type": "GizmoFacade",
+      "tutorial": "/guide/transforms",
+      "members": [
+        "state",
+        "setEnabled",
+        "setMode",
+        "setSpace",
+        "attachByName",
+        "attachSelection",
+        "detach"
+      ]
+    },
+    {
+      "property": "materials",
+      "type": "MaterialFacade",
+      "tutorial": "/guide/materials",
+      "members": [
+        "state",
+        "applyColorByName",
+        "applyColorToSelection",
+        "setWireframeByName",
+        "setWireframeOnSelection",
+        "clearByName",
+        "clearSelection",
+        "clearAll"
+      ]
+    },
+    {
+      "property": "measurements",
+      "type": "MeasurementFacade",
+      "tutorial": "/guide/measurements",
+      "members": [
+        "state",
+        "measureDistanceBetweenPoints",
+        "measureDistanceBetweenObjects",
+        "measureAngleBetweenPoints",
+        "measureTriangleAreaBetweenPoints",
+        "clear",
+        "clearAll"
+      ]
+    },
+    {
+      "property": "annotations",
+      "type": "AnnotationFacade",
+      "tutorial": "/guide/annotations",
+      "members": [
+        "state",
+        "addWorldLabel",
+        "addObjectLabel",
+        "update",
+        "setVisible",
+        "clear",
+        "clearAll"
+      ]
+    },
+    {
+      "property": "inspector",
+      "type": "InspectorFacade",
+      "tutorial": "/guide/inspection",
+      "members": [
+        "state"
+      ]
+    },
+    {
+      "property": "performance",
+      "type": "PerformanceFacade",
+      "tutorial": "/guide/performance",
+      "members": [
+        "state"
+      ]
+    },
+    {
+      "property": "debug",
+      "type": "DebugFacade",
+      "tutorial": "/guide/inspection",
+      "members": [
+        "state"
+      ]
+    },
+    {
+      "property": "overlays",
+      "type": "OverlayFacade",
+      "tutorial": "/guide/overlays",
+      "members": [
+        "state",
+        "addCss3DWorld",
+        "addCss3DObject",
+        "addHudItem",
+        "update",
+        "setVisible",
+        "clear",
+        "clearAll"
+      ]
+    },
+    {
+      "property": "highlight",
+      "type": "HighlightFacade",
+      "tutorial": "/guide/highlighting",
+      "members": [
+        "state",
+        "setHoverEnabled",
+        "setSelectionEnabled",
+        "setHoverColor",
+        "setSelectionColor",
+        "clear"
+      ]
+    },
+    {
+      "property": "textures",
+      "type": "TextureFacade",
+      "tutorial": "/guide/textures",
+      "members": [
+        "state",
+        "applyColorMapByName",
+        "applyColorMapToSelection",
+        "applyNormalMapByName",
+        "applyNormalMapToSelection",
+        "applyRoughnessMapByName",
+        "applyRoughnessMapToSelection",
+        "applyMetalnessMapByName",
+        "applyMetalnessMapToSelection",
+        "registerDataTexture",
+        "registerCanvasTexture",
+        "registerVideoTexture",
+        "clearRegisteredTexture",
+        "clearRegisteredTextures",
+        "clearChannelByName",
+        "clearSelectionChannel",
+        "clearByName",
+        "clearSelection",
+        "clearAll"
+      ]
+    },
+    {
+      "property": "transform",
+      "type": "TransformFacade",
+      "tutorial": "/guide/transforms",
+      "members": [
+        "setPositionByName",
+        "setPositionOnSelection",
+        "setRotationByName",
+        "setRotationOnSelection",
+        "setScaleByName",
+        "setScaleOnSelection",
+        "setByName",
+        "setOnSelection",
+        "lookAtByName",
+        "lookAtSelection",
+        "resetByName",
+        "resetSelection"
+      ]
+    },
+    {
+      "property": "shadow",
+      "type": "ShadowFacade",
+      "tutorial": "/guide/shadows",
+      "members": [
+        "state",
+        "setEnabled",
+        "setQuality",
+        "setBias",
+        "setNormalBias",
+        "setCoverage",
+        "setMaxDistance",
+        "setCastByName",
+        "setCastOnSelection",
+        "setReceiveByName",
+        "setReceiveOnSelection",
+        "clearByName",
+        "clearSelection",
+        "clearAll"
+      ]
+    },
+    {
+      "property": "postprocessing",
+      "type": "PostProcessingFacade",
+      "tutorial": "/guide/postprocessing",
+      "members": [
+        "state",
+        "setEnabled",
+        "applyPreset",
+        "applyQualityProfile",
+        "applyViewMode",
+        "setPassOrder",
+        "applyBloomStyle",
+        "applyOutlineStyle",
+        "setOutlineScope",
+        "restoreBaseSemantic",
+        "applyVisualStyle",
+        "applyAntiAliasingStyle",
+        "applyOutputStyle",
+        "setResolutionScale",
+        "setResolutionStrategy",
+        "setToneMapping",
+        "setToneMappingExposure",
+        "setOutputColorSpace",
+        "setOutlineEnabled",
+        "setBloomEnabled",
+        "setFxaaEnabled",
+        "setBloomStrength",
+        "setBloomRadius",
+        "setBloomThreshold"
+      ]
+    },
+    {
+      "property": "time",
+      "type": "TimeFacade",
+      "tutorial": "/guide/animation",
+      "members": [
+        "state",
+        "setTimeScale",
+        "pause",
+        "resume",
+        "reset"
+      ]
+    },
+    {
+      "property": "animation",
+      "type": "AnimationFacade",
+      "tutorial": "/guide/animation",
+      "members": [
+        "state",
+        "listClipsByName",
+        "listSelectionClips",
+        "playClipByName",
+        "playSequenceByName",
+        "transitionClipByName",
+        "transitionToRandomClipByName",
+        "playSelectionClip",
+        "playSelectionSequence",
+        "transitionSelectionClip",
+        "transitionToNextSelectionClip",
+        "transitionToPreviousSelectionClip",
+        "transitionToRandomSelectionClip",
+        "pauseByName",
+        "pauseSelection",
+        "pauseAll",
+        "resumeByName",
+        "resumeSelection",
+        "resumeAll",
+        "stopByName",
+        "stopSelection",
+        "stopAll"
+      ]
+    },
+    {
+      "property": "compute",
+      "type": "ComputeFacade",
+      "tutorial": "/advanced/compute",
+      "members": [
+        "state",
+        "registerResource",
+        "registerTask",
+        "unregisterResource",
+        "unregisterTask",
+        "runTask"
+      ]
+    },
+    {
+      "property": "tsl",
+      "type": "TSLFacade",
+      "tutorial": "/advanced/tsl",
+      "members": [
+        "state",
+        "registerGraph",
+        "unregisterGraph",
+        "activateGraph",
+        "deactivateGraph"
+      ]
+    },
+    {
+      "property": "webgpuPostfx",
+      "type": "WebGPUPostFXFacade",
+      "tutorial": "/advanced/postfx",
+      "members": [
+        "state",
+        "registerPipeline",
+        "registerEffect",
+        "unregisterPipeline",
+        "unregisterEffect",
+        "enableEffect",
+        "disableEffect"
+      ]
+    },
+    {
+      "property": "xr",
+      "type": "XRFacade",
+      "tutorial": "/advanced/xr",
+      "members": [
+        "state",
+        "registerCapability",
+        "registerSession",
+        "unregisterCapability",
+        "unregisterSession",
+        "startSession",
+        "stopSession"
+      ]
+    },
+    {
+      "property": "physics",
+      "type": "PhysicsFacade",
+      "tutorial": "/advanced/physics",
+      "members": [
+        "state",
+        "registerBackend",
+        "registerWorld",
+        "unregisterBackend",
+        "unregisterWorld",
+        "registerBody",
+        "unregisterBody",
+        "startWorld",
+        "stopWorld",
+        "stepWorld"
+      ]
+    },
+    {
+      "property": "render",
+      "type": "RenderFacade",
+      "tutorial": "/guide/camera",
+      "members": [
+        "canvas",
+        "viewport",
+        "resize"
+      ]
+    },
+    {
+      "property": "events",
+      "type": "EventFacade",
+      "tutorial": "/guide/events",
+      "members": [
+        "on",
+        "off"
+      ]
+    },
+    {
+      "property": "diagnostics",
+      "type": "DiagnosticsFacade",
+      "tutorial": "/guide/diagnostics",
+      "members": [
+        "getSnapshot"
+      ]
+    }
+  ],
+  "events": [
+    "renderContextLost",
+    "renderLoopFailed",
+    "resize",
+    "frameTick",
+    "beforeRender",
+    "afterRender",
+    "sceneGraphChanged",
+    "modelBoundsCalculated",
+    "modelLoadStart",
+    "modelLoadProgress",
+    "modelLoadError",
+    "objectHovered",
+    "objectClicked",
+    "objectDoubleClicked",
+    "selectionChanged",
+    "animationStarted",
+    "animationTransitionStarted",
+    "animationTransitionCompleted",
+    "animationPaused",
+    "animationResumed",
+    "animationStopped",
+    "animationFinished",
+    "animationSequenceStarted",
+    "animationSequenceStepChanged",
+    "animationSequenceCompleted",
+    "diagnostic"
+  ]
+}

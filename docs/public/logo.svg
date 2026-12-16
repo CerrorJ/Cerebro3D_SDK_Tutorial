@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 100 100" role="img" aria-label="Cerebro3D SDK 教程"><title>Cerebro3D SDK 教程</title>
+  <polygon points="50,8 36,26 50,26" fill="#A7E9D1"/>
+  <polygon points="50,8 64,26 50,26" fill="#64D9AD"/>
+  <polygon points="36,26 50,44 50,26" fill="#168564"/>
+  <polygon points="64,26 50,44 50,26" fill="#0F5F47"/>
+  <polygon points="8,44 47,52 47,92 8,84" fill="#168564"/>
+  <polygon points="92,44 53,52 53,92 92,84" fill="#0F5F47"/>
+</svg>

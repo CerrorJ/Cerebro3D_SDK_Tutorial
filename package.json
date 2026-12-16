@@ -1,0 +1,46 @@
+{
+  "name": "cerebro3d-tutorial",
+  "version": "1.0.0",
+  "description": "Cerebro3D SDK 1.0.0 权威中文指南与交互式演练场（Vue 3 + VitePress）",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CerrorJ/Cerebro3D_SDK_Tutorial.git"
+  },
+  "type": "module",
+  "packageManager": "pnpm@10.23.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs --host 127.0.0.1 --port 5174",
+    "build": "pnpm docs:check && pnpm lessons:check && pnpm assets:check && vue-tsc --noEmit && vitepress build docs",
+    "preview": "vitepress preview docs --host 127.0.0.1 --port 4174",
+    "typecheck": "vue-tsc --noEmit",
+    "generate:model": "node scripts/generate-model.mjs",
+    "docs:sync": "node scripts/sync-reference.mjs --write",
+    "docs:check": "node scripts/sync-reference.mjs",
+    "assets:sync": "node scripts/prepare-assets.mjs --write",
+    "assets:check": "node scripts/prepare-assets.mjs",
+    "lessons:check": "node scripts/check-lessons.mjs",
+    "lessons:accept": "node scripts/check-lessons.mjs --accept-runtime-review"
+  },
+  "dependencies": {
+    "@cerebro3d/core": "link:../Cerebro3D-SDK/packages/core",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.183.2",
+    "vue": "3.5.44"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@types/three": "^0.183.1",
+    "@webgpu/types": "^0.1.74",
+    "typescript": "~5.9.3",
+    "vitepress": "1.6.4",
+    "vue-tsc": "^3.1.5"
+  }
+}

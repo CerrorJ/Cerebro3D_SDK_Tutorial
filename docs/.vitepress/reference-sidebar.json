@@ -1,0 +1,198 @@
+[
+  {
+    "text": "动画 / types",
+    "link": "/reference/animation-types"
+  },
+  {
+    "text": "标注 / types",
+    "link": "/reference/annotation-types"
+  },
+  {
+    "text": "资源与缓存 / AssetCacheManager",
+    "link": "/reference/assets-asset-cache-manager"
+  },
+  {
+    "text": "资源与缓存 / types",
+    "link": "/reference/assets-types"
+  },
+  {
+    "text": "Compute / BasicComputeProvider",
+    "link": "/reference/compute-basic-compute-provider"
+  },
+  {
+    "text": "Compute / types",
+    "link": "/reference/compute-types"
+  },
+  {
+    "text": "Compute / WebGPUComputeProvider",
+    "link": "/reference/compute-web-gpucompute-provider"
+  },
+  {
+    "text": "引擎配置 / feature-types",
+    "link": "/reference/config-feature-types"
+  },
+  {
+    "text": "引擎配置 / types",
+    "link": "/reference/config-types"
+  },
+  {
+    "text": "引擎与公开门面 / CerebroEngine",
+    "link": "/reference/core-cerebro-engine"
+  },
+  {
+    "text": "引擎与公开门面 / constants",
+    "link": "/reference/core-constants"
+  },
+  {
+    "text": "引擎与公开门面 / facades",
+    "link": "/reference/core-facades"
+  },
+  {
+    "text": "引擎与公开门面 / types",
+    "link": "/reference/core-types"
+  },
+  {
+    "text": "调试 / types",
+    "link": "/reference/debug-types"
+  },
+  {
+    "text": "诊断与错误 / CerebroError",
+    "link": "/reference/diagnostics-cerebro-error"
+  },
+  {
+    "text": "诊断与错误 / types",
+    "link": "/reference/diagnostics-types"
+  },
+  {
+    "text": "环境 / types",
+    "link": "/reference/environment-types"
+  },
+  {
+    "text": "事件 / event-map",
+    "link": "/reference/events-event-map"
+  },
+  {
+    "text": "事件 / event-types",
+    "link": "/reference/events-event-types"
+  },
+  {
+    "text": "导出 / types",
+    "link": "/reference/exporters-types"
+  },
+  {
+    "text": "Gizmo / types",
+    "link": "/reference/gizmo-types"
+  },
+  {
+    "text": "高亮 / types",
+    "link": "/reference/highlight-types"
+  },
+  {
+    "text": "对象检查 / types",
+    "link": "/reference/inspector-types"
+  },
+  {
+    "text": "交互选择 / types",
+    "link": "/reference/interaction-types"
+  },
+  {
+    "text": "生命周期 / types",
+    "link": "/reference/lifecycle-types"
+  },
+  {
+    "text": "材质 / types",
+    "link": "/reference/materials-types"
+  },
+  {
+    "text": "测量 / types",
+    "link": "/reference/measurement-types"
+  },
+  {
+    "text": "覆盖层 / types",
+    "link": "/reference/overlay-types"
+  },
+  {
+    "text": "性能 / types",
+    "link": "/reference/performance-types"
+  },
+  {
+    "text": "Physics / BasicPhysicsProvider",
+    "link": "/reference/physics-basic-physics-provider"
+  },
+  {
+    "text": "Physics / RapierPhysicsProvider",
+    "link": "/reference/physics-rapier-physics-provider"
+  },
+  {
+    "text": "Physics / types",
+    "link": "/reference/physics-types"
+  },
+  {
+    "text": "WebGPU PostFX / BasicWebGPUPostFXProvider",
+    "link": "/reference/postfx-basic-web-gpupost-fxprovider"
+  },
+  {
+    "text": "WebGPU PostFX / types",
+    "link": "/reference/postfx-types"
+  },
+  {
+    "text": "WebGPU PostFX / WebGPUPostFXProvider",
+    "link": "/reference/postfx-web-gpupost-fxprovider"
+  },
+  {
+    "text": "后处理 / types",
+    "link": "/reference/postprocessing-types"
+  },
+  {
+    "text": "渲染后端 / native-types",
+    "link": "/reference/render-native-types"
+  },
+  {
+    "text": "渲染后端 / types",
+    "link": "/reference/render-types"
+  },
+  {
+    "text": "场景与序列化 / serialization",
+    "link": "/reference/scene-serialization"
+  },
+  {
+    "text": "场景与序列化 / types",
+    "link": "/reference/scene-types"
+  },
+  {
+    "text": "阴影 / types",
+    "link": "/reference/shadow-types"
+  },
+  {
+    "text": "纹理 / types",
+    "link": "/reference/textures-types"
+  },
+  {
+    "text": "时间 / types",
+    "link": "/reference/time-types"
+  },
+  {
+    "text": "TSL / BasicTSLProvider",
+    "link": "/reference/tsl-basic-tslprovider"
+  },
+  {
+    "text": "TSL / ThreeTSLProvider",
+    "link": "/reference/tsl-three-tslprovider"
+  },
+  {
+    "text": "TSL / types",
+    "link": "/reference/tsl-types"
+  },
+  {
+    "text": "XR / BasicXRRuntimeProvider",
+    "link": "/reference/xr-basic-xrruntime-provider"
+  },
+  {
+    "text": "XR / types",
+    "link": "/reference/xr-types"
+  },
+  {
+    "text": "XR / WebXRRuntimeProvider",
+    "link": "/reference/xr-web-xrruntime-provider"
+  }
+]

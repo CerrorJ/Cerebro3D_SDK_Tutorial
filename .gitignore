@@ -1,0 +1,12 @@
+node_modules/
+/.vitepress/
+docs/.vitepress/dist/
+docs/.vitepress/dist-subpath/
+docs/.vitepress/cache/
+.impeccable/
+DESIGN.md
+PRODUCT.md
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
